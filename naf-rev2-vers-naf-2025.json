@@ -1,0 +1,7696 @@
+{
+ "01.11Z": {
+  "label": "Culture de céréales (à l'exception du riz), de légumineuses et de graines oléagineuses",
+  "official": [
+   "01.11Y"
+  ],
+  "observed": {
+   "01.11Y": 139070
+  }
+ },
+ "01.12Z": {
+  "label": "Culture du riz",
+  "official": [
+   "01.12Y"
+  ],
+  "observed": {
+   "01.12Y": 114
+  }
+ },
+ "01.13Z": {
+  "label": "Culture de légumes, de melons, de racines et de tubercules",
+  "official": [
+   "01.13Y"
+  ],
+  "observed": {
+   "01.13Y": 33219
+  }
+ },
+ "01.14Z": {
+  "label": "Culture de la canne à sucre",
+  "official": [
+   "01.14Y"
+  ],
+  "observed": {
+   "01.14Y": 5287
+  }
+ },
+ "01.15Z": {
+  "label": "Culture du tabac",
+  "official": [
+   "01.15Y"
+  ],
+  "observed": {
+   "01.15Y": 153
+  }
+ },
+ "01.16Z": {
+  "label": "Culture de plantes à fibres",
+  "official": [
+   "01.16Y"
+  ],
+  "observed": {
+   "01.16Y": 436
+  }
+ },
+ "01.19Z": {
+  "label": "Autres cultures non permanentes",
+  "official": [
+   "01.19Y",
+   "01.13Y"
+  ],
+  "observed": {
+   "01.19Y": 9676,
+   "01.13Y": 66
+  }
+ },
+ "01.21Z": {
+  "label": "Culture de la vigne",
+  "official": [
+   "01.21Y"
+  ],
+  "observed": {
+   "01.21Y": 111577
+  }
+ },
+ "01.22Z": {
+  "label": "Culture de fruits tropicaux et subtropicaux",
+  "official": [
+   "01.22Y"
+  ],
+  "observed": {
+   "01.22Y": 6574
+  }
+ },
+ "01.23Z": {
+  "label": "Culture d'agrumes",
+  "official": [
+   "01.23Y"
+  ],
+  "observed": {
+   "01.23Y": 620
+  }
+ },
+ "01.24Z": {
+  "label": "Culture de fruits à pépins et à noyau",
+  "official": [
+   "01.24Y"
+  ],
+  "observed": {
+   "01.24Y": 14852
+  }
+ },
+ "01.25Z": {
+  "label": "Culture d'autres fruits d'arbres ou d'arbustes et de fruits à coque",
+  "official": [
+   "01.25Y"
+  ],
+  "observed": {
+   "01.25Y": 4961
+  }
+ },
+ "01.26Z": {
+  "label": "Culture de fruits oléagineux",
+  "official": [
+   "01.26Y"
+  ],
+  "observed": {
+   "01.26Y": 2670
+  }
+ },
+ "01.27Z": {
+  "label": "Culture de plantes à boissons",
+  "official": [
+   "01.27Y"
+  ],
+  "observed": {
+   "01.27Y": 151
+  }
+ },
+ "01.28Z": {
+  "label": "Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques",
+  "official": [
+   "01.28Y",
+   "01.13Y"
+  ],
+  "observed": {
+   "01.28Y": 6037,
+   "01.13Y": 3
+  }
+ },
+ "01.29Z": {
+  "label": "Autres cultures permanentes",
+  "official": [
+   "01.29Y"
+  ],
+  "observed": {
+   "01.29Y": 2977
+  }
+ },
+ "01.30Z": {
+  "label": "Reproduction de plantes",
+  "official": [
+   "01.30Y"
+  ],
+  "observed": {
+   "01.30Y": 5842
+  }
+ },
+ "01.41Z": {
+  "label": "Élevage de vaches laitières",
+  "official": [
+   "01.41Y"
+  ],
+  "observed": {
+   "01.41Y": 48698
+  }
+ },
+ "01.42Z": {
+  "label": "Élevage d'autres bovins et de buffles",
+  "official": [
+   "01.42Y",
+   "01.41Y"
+  ],
+  "observed": {
+   "01.42Y": 74031,
+   "01.41Y": 39
+  }
+ },
+ "01.43Z": {
+  "label": "Élevage de chevaux et d'autres équidés",
+  "official": [
+   "01.43Y"
+  ],
+  "observed": {
+   "01.43Y": 22346
+  }
+ },
+ "01.44Z": {
+  "label": "Élevage de chameaux et d'autres camélidés",
+  "official": [
+   "01.44Y"
+  ],
+  "observed": {
+   "01.44Y": 158
+  }
+ },
+ "01.45Z": {
+  "label": "Élevage d'ovins et de caprins",
+  "official": [
+   "01.45Y"
+  ],
+  "observed": {
+   "01.45Y": 29588
+  }
+ },
+ "01.46Z": {
+  "label": "Élevage de porcins",
+  "official": [
+   "01.46Y"
+  ],
+  "observed": {
+   "01.46Y": 6485
+  }
+ },
+ "01.47Z": {
+  "label": "Élevage de volailles",
+  "official": [
+   "01.47Y"
+  ],
+  "observed": {
+   "01.47Y": 14616
+  }
+ },
+ "01.49Z": {
+  "label": "Élevage d'autres animaux",
+  "official": [
+   "01.48J",
+   "01.48G",
+   "01.48H",
+   "01.47Y"
+  ],
+  "observed": {
+   "01.48J": 27613,
+   "01.48G": 27038,
+   "01.48H": 21793,
+   "01.47Y": 104
+  }
+ },
+ "01.50Z": {
+  "label": "Culture et élevage associés",
+  "official": [
+   "01.50Y"
+  ],
+  "observed": {
+   "01.50Y": 56352
+  }
+ },
+ "01.61Z": {
+  "label": "Activités de soutien aux cultures",
+  "official": [
+   "01.61Y"
+  ],
+  "observed": {
+   "01.61Y": 30719
+  }
+ },
+ "01.62Z": {
+  "label": "Activités de soutien à la production animale",
+  "official": [
+   "01.62Y",
+   "01.47Y"
+  ],
+  "observed": {
+   "01.62Y": 8582,
+   "01.47Y": 11
+  }
+ },
+ "01.63Z": {
+  "label": "Traitement primaire des récoltes",
+  "official": [
+   "01.63Y"
+  ],
+  "observed": {
+   "01.63Y": 90
+  }
+ },
+ "01.64Z": {
+  "label": "Traitement des semences",
+  "official": [
+   "01.63Y"
+  ],
+  "observed": {
+   "01.63Y": 51
+  }
+ },
+ "01.70Z": {
+  "label": "Chasse, piégeage et services annexes",
+  "official": [
+   "01.70Y"
+  ],
+  "observed": {
+   "01.70Y": 453
+  }
+ },
+ "02.10Z": {
+  "label": "Sylviculture et autres activités forestières",
+  "official": [
+   "02.10Y"
+  ],
+  "observed": {
+   "02.10Y": 35573
+  }
+ },
+ "02.20Z": {
+  "label": "Exploitation forestière",
+  "official": [
+   "02.20Y"
+  ],
+  "observed": {
+   "02.20Y": 13215
+  }
+ },
+ "02.30Z": {
+  "label": "Récolte de produits forestiers non ligneux poussant à l'état sauvage",
+  "official": [
+   "02.30Y"
+  ],
+  "observed": {
+   "02.30Y": 381
+  }
+ },
+ "02.40Z": {
+  "label": "Services de soutien à l'exploitation forestière",
+  "official": [
+   "02.40Y"
+  ],
+  "observed": {
+   "02.40Y": 12454
+  }
+ },
+ "03.11Z": {
+  "label": "Pêche en mer",
+  "official": [
+   "03.11Y",
+   "03.30Y"
+  ],
+  "observed": {
+   "03.11Y": 9675,
+   "03.30Y": 0
+  }
+ },
+ "03.12Z": {
+  "label": "Pêche en eau douce",
+  "official": [
+   "03.12Y",
+   "03.30Y"
+  ],
+  "observed": {
+   "03.12Y": 466,
+   "03.30Y": 0
+  }
+ },
+ "03.21Z": {
+  "label": "Aquaculture en mer",
+  "official": [
+   "03.21Y",
+   "03.30Y"
+  ],
+  "observed": {
+   "03.21Y": 3693,
+   "03.30Y": 0
+  }
+ },
+ "03.22Z": {
+  "label": "Aquaculture en eau douce",
+  "official": [
+   "03.22Y",
+   "01.48J",
+   "03.30Y"
+  ],
+  "observed": {
+   "03.22Y": 1387,
+   "01.48J": 3,
+   "03.30Y": 0
+  }
+ },
+ "05.10Z": {
+  "label": "Extraction de houille",
+  "official": [
+   "05.10Y"
+  ],
+  "observed": {
+   "05.10Y": 7
+  }
+ },
+ "05.20Z": {
+  "label": "Extraction de lignite",
+  "official": [
+   "05.20Y"
+  ],
+  "observed": {
+   "05.20Y": 0
+  }
+ },
+ "06.10Z": {
+  "label": "Extraction de pétrole brut",
+  "official": [
+   "06.10Y"
+  ],
+  "observed": {
+   "06.10Y": 126
+  }
+ },
+ "06.20Z": {
+  "label": "Extraction de gaz naturel",
+  "official": [
+   "06.20Y"
+  ],
+  "observed": {
+   "06.20Y": 7
+  }
+ },
+ "07.10Z": {
+  "label": "Extraction de minerais de fer",
+  "official": [
+   "07.10Y"
+  ],
+  "observed": {
+   "07.10Y": 14
+  }
+ },
+ "07.21Z": {
+  "label": "Extraction de minerais d'uranium et de thorium",
+  "official": [
+   "07.21Y"
+  ],
+  "observed": {
+   "07.21Y": 3
+  }
+ },
+ "07.29Z": {
+  "label": "Extraction d'autres minerais de métaux non ferreux",
+  "official": [
+   "07.29Y"
+  ],
+  "observed": {
+   "07.29Y": 238
+  }
+ },
+ "08.11Z": {
+  "label": "Extraction de pierres ornementales et de construction, de calcaire industriel, de gypse, de craie et d'ardoise",
+  "official": [
+   "08.11Y"
+  ],
+  "observed": {
+   "08.11Y": 399
+  }
+ },
+ "08.12Z": {
+  "label": "Exploitation de gravières et sablières, extraction d'argiles et de kaolin",
+  "official": [
+   "08.12Y"
+  ],
+  "observed": {
+   "08.12Y": 922
+  }
+ },
+ "08.91Z": {
+  "label": "Extraction des minéraux chimiques et d'engrais minéraux",
+  "official": [
+   "08.91Y"
+  ],
+  "observed": {
+   "08.91Y": 33
+  }
+ },
+ "08.92Z": {
+  "label": "Extraction de tourbe",
+  "official": [
+   "08.92Y"
+  ],
+  "observed": {
+   "08.92Y": 8
+  }
+ },
+ "08.93Z": {
+  "label": "Production de sel",
+  "official": [
+   "08.93Y"
+  ],
+  "observed": {
+   "08.93Y": 734
+  }
+ },
+ "08.99Z": {
+  "label": "Autres activités extractives n.c.a.",
+  "official": [
+   "08.99Y"
+  ],
+  "observed": {
+   "08.99Y": 62
+  }
+ },
+ "09.10Z": {
+  "label": "Activités de soutien à l'extraction d'hydrocarbures",
+  "official": [
+   "09.10Y"
+  ],
+  "observed": {
+   "09.10Y": 74
+  }
+ },
+ "09.90Z": {
+  "label": "Activités de soutien aux autres industries extractives",
+  "official": [
+   "09.90Y"
+  ],
+  "observed": {
+   "09.90Y": 69
+  }
+ },
+ "10.11Z": {
+  "label": "Transformation et conservation de la viande de boucherie",
+  "official": [
+   "10.11Y"
+  ],
+  "observed": {
+   "10.11Y": 2559
+  }
+ },
+ "10.12Z": {
+  "label": "Transformation et conservation de la viande de volaille",
+  "official": [
+   "10.12Y"
+  ],
+  "observed": {
+   "10.12Y": 433
+  }
+ },
+ "10.13A": {
+  "label": "Préparation industrielle de produits à base de viande",
+  "official": [
+   "10.13H",
+   "10.89Y",
+   "10.13G"
+  ],
+  "observed": {
+   "10.13H": 357,
+   "10.89Y": 303,
+   "10.13G": 145
+  }
+ },
+ "10.13B": {
+  "label": "Charcuterie",
+  "official": [
+   "10.13H"
+  ],
+  "observed": {
+   "10.13H": 2658
+  }
+ },
+ "10.20Z": {
+  "label": "Transformation et conservation de poisson, de crustacés et de mollusques",
+  "official": [
+   "10.20Y"
+  ],
+  "observed": {
+   "10.20Y": 646
+  }
+ },
+ "10.31Z": {
+  "label": "Transformation et conservation de pommes de terre",
+  "official": [
+   "10.31Y"
+  ],
+  "observed": {
+   "10.31Y": 140
+  }
+ },
+ "10.32Z": {
+  "label": "Préparation de jus de fruits et légumes",
+  "official": [
+   "10.32Y"
+  ],
+  "observed": {
+   "10.32Y": 570
+  }
+ },
+ "10.39A": {
+  "label": "Autre transformation et conservation de légumes",
+  "official": [
+   "10.39G"
+  ],
+  "observed": {
+   "10.39G": 700
+  }
+ },
+ "10.39B": {
+  "label": "Transformation et conservation de fruits",
+  "official": [
+   "10.39H"
+  ],
+  "observed": {
+   "10.39H": 1852
+  }
+ },
+ "10.41A": {
+  "label": "Fabrication d'huiles et graisses brutes",
+  "official": [
+   "10.41Y"
+  ],
+  "observed": {
+   "10.41Y": 281
+  }
+ },
+ "10.41B": {
+  "label": "Fabrication d'huiles et graisses raffinées",
+  "official": [
+   "10.41Y"
+  ],
+  "observed": {
+   "10.41Y": 121
+  }
+ },
+ "10.42Z": {
+  "label": "Fabrication de margarine et graisses comestibles similaires",
+  "official": [
+   "10.42Y"
+  ],
+  "observed": {
+   "10.42Y": 9
+  }
+ },
+ "10.51A": {
+  "label": "Fabrication de lait liquide et de produits frais",
+  "official": [
+   "10.51G"
+  ],
+  "observed": {
+   "10.51G": 229
+  }
+ },
+ "10.51B": {
+  "label": "Fabrication de beurre",
+  "official": [
+   "10.51J"
+  ],
+  "observed": {
+   "10.51J": 20
+  }
+ },
+ "10.51C": {
+  "label": "Fabrication de fromage",
+  "official": [
+   "10.51H"
+  ],
+  "observed": {
+   "10.51H": 887
+  }
+ },
+ "10.51D": {
+  "label": "Fabrication d'autres produits laitiers",
+  "official": [
+   "10.51J"
+  ],
+  "observed": {
+   "10.51J": 101
+  }
+ },
+ "10.52Z": {
+  "label": "Fabrication de glaces et sorbets",
+  "official": [
+   "10.52Y"
+  ],
+  "observed": {
+   "10.52Y": 843
+  }
+ },
+ "10.61A": {
+  "label": "Meunerie",
+  "official": [
+   "10.61G",
+   "10.62Y"
+  ],
+  "observed": {
+   "10.61G": 424,
+   "10.62Y": 0
+  }
+ },
+ "10.61B": {
+  "label": "Autres activités du travail des grains",
+  "official": [
+   "10.61H"
+  ],
+  "observed": {
+   "10.61H": 111
+  }
+ },
+ "10.62Z": {
+  "label": "Fabrication de produits amylacés",
+  "official": [
+   "10.62Y"
+  ],
+  "observed": {
+   "10.62Y": 20
+  }
+ },
+ "10.71A": {
+  "label": "Fabrication industrielle de pain et de pâtisserie fraîche",
+  "official": [
+   "10.71G",
+   "10.61H"
+  ],
+  "observed": {
+   "10.71G": 893,
+   "10.61H": 1
+  }
+ },
+ "10.71B": {
+  "label": "Cuisson de produits de boulangerie",
+  "official": [
+   "47.24Y"
+  ],
+  "observed": {
+   "47.24Y": 2192
+  }
+ },
+ "10.71C": {
+  "label": "Boulangerie et boulangerie-pâtisserie",
+  "official": [
+   "10.71H"
+  ],
+  "observed": {
+   "10.71H": 36381
+  }
+ },
+ "10.71D": {
+  "label": "Pâtisserie",
+  "official": [
+   "10.71J"
+  ],
+  "observed": {
+   "10.71J": 10508
+  }
+ },
+ "10.72Z": {
+  "label": "Fabrication de biscuits, biscottes et pâtisseries de conservation",
+  "official": [
+   "10.72Y"
+  ],
+  "observed": {
+   "10.72Y": 6057
+  }
+ },
+ "10.73Z": {
+  "label": "Fabrication de pâtes alimentaires",
+  "official": [
+   "10.73Y"
+  ],
+  "observed": {
+   "10.73Y": 458
+  }
+ },
+ "10.81Z": {
+  "label": "Fabrication de sucre",
+  "official": [
+   "10.81Y"
+  ],
+  "observed": {
+   "10.81Y": 40
+  }
+ },
+ "10.82Z": {
+  "label": "Fabrication de cacao, chocolat et de produits de confiserie",
+  "official": [
+   "10.82Y"
+  ],
+  "observed": {
+   "10.82Y": 2321
+  }
+ },
+ "10.83Z": {
+  "label": "Transformation du thé et du café",
+  "official": [
+   "10.83Y"
+  ],
+  "observed": {
+   "10.83Y": 1367
+  }
+ },
+ "10.84Z": {
+  "label": "Fabrication de condiments et assaisonnements",
+  "official": [
+   "10.84Y"
+  ],
+  "observed": {
+   "10.84Y": 533
+  }
+ },
+ "10.85Z": {
+  "label": "Fabrication de plats préparés",
+  "official": [
+   "10.85Y"
+  ],
+  "observed": {
+   "10.85Y": 2911
+  }
+ },
+ "10.86Z": {
+  "label": "Fabrication d'aliments homogénéisés et diététiques",
+  "official": [
+   "10.86Y",
+   "10.61H",
+   "10.71H",
+   "10.71J",
+   "10.72Y",
+   "10.73Y",
+   "10.61G",
+   "10.62Y",
+   "10.71G"
+  ],
+  "observed": {
+   "10.86Y": 190,
+   "10.61H": 1,
+   "10.71H": 1,
+   "10.71J": 1,
+   "10.72Y": 1,
+   "10.73Y": 1,
+   "10.61G": 0,
+   "10.62Y": 0,
+   "10.71G": 0
+  }
+ },
+ "10.89Z": {
+  "label": "Fabrication d'autres produits alimentaires n.c.a.",
+  "official": [
+   "10.89Y",
+   "11.07H"
+  ],
+  "observed": {
+   "10.89Y": 2236,
+   "11.07H": 5
+  }
+ },
+ "10.91Z": {
+  "label": "Fabrication d'aliments pour animaux de ferme",
+  "official": [
+   "10.91Y"
+  ],
+  "observed": {
+   "10.91Y": 370
+  }
+ },
+ "10.92Z": {
+  "label": "Fabrication d'aliments pour animaux de compagnie",
+  "official": [
+   "10.92Y"
+  ],
+  "observed": {
+   "10.92Y": 276
+  }
+ },
+ "11.01Z": {
+  "label": "Production de boissons alcooliques distillées",
+  "official": [
+   "11.01Y"
+  ],
+  "observed": {
+   "11.01Y": 1883
+  }
+ },
+ "11.02A": {
+  "label": "Fabrication de vins effervescents",
+  "official": [
+   "11.02G"
+  ],
+  "observed": {
+   "11.02G": 384
+  }
+ },
+ "11.02B": {
+  "label": "Vinification",
+  "official": [
+   "11.02H"
+  ],
+  "observed": {
+   "11.02H": 1276
+  }
+ },
+ "11.03Z": {
+  "label": "Fabrication de cidre et de vins de fruits",
+  "official": [
+   "11.03Y"
+  ],
+  "observed": {
+   "11.03Y": 250
+  }
+ },
+ "11.04Z": {
+  "label": "Production d'autres boissons fermentées non distillées",
+  "official": [
+   "11.04Y"
+  ],
+  "observed": {
+   "11.04Y": 165
+  }
+ },
+ "11.05Z": {
+  "label": "Fabrication de bière",
+  "official": [
+   "11.05Y"
+  ],
+  "observed": {
+   "11.05Y": 3041
+  }
+ },
+ "11.06Z": {
+  "label": "Fabrication de malt",
+  "official": [
+   "11.06Y"
+  ],
+  "observed": {
+   "11.06Y": 27
+  }
+ },
+ "11.07A": {
+  "label": "Industrie des eaux de table",
+  "official": [
+   "11.07G"
+  ],
+  "observed": {
+   "11.07G": 118
+  }
+ },
+ "11.07B": {
+  "label": "Production de boissons rafraîchissantes",
+  "official": [
+   "11.07H",
+   "10.89Y",
+   "10.51G"
+  ],
+  "observed": {
+   "11.07H": 438,
+   "10.89Y": 149,
+   "10.51G": 3
+  }
+ },
+ "12.00Z": {
+  "label": "Fabrication de produits à base de tabac",
+  "official": [
+   "12.00Y"
+  ],
+  "observed": {
+   "12.00Y": 31
+  }
+ },
+ "13.10Z": {
+  "label": "Préparation de fibres textiles et filature",
+  "official": [
+   "13.10Y"
+  ],
+  "observed": {
+   "13.10Y": 442
+  }
+ },
+ "13.20Z": {
+  "label": "Tissage",
+  "official": [
+   "13.20Y",
+   "13.96Y",
+   "23.99Y"
+  ],
+  "observed": {
+   "13.20Y": 502,
+   "13.96Y": 74,
+   "23.99Y": 2
+  }
+ },
+ "13.30Z": {
+  "label": "Ennoblissement textile",
+  "official": [
+   "13.30Y"
+  ],
+  "observed": {
+   "13.30Y": 2554
+  }
+ },
+ "13.91Z": {
+  "label": "Fabrication d'étoffes à mailles",
+  "official": [
+   "13.91Y"
+  ],
+  "observed": {
+   "13.91Y": 721
+  }
+ },
+ "13.92Z": {
+  "label": "Fabrication d'articles textiles, sauf habillement",
+  "official": [
+   "13.92Y",
+   "13.96Y"
+  ],
+  "observed": {
+   "13.92Y": 8060,
+   "13.96Y": 2721,
+   "13.99Y": 657,
+   "14.10Y": 144,
+   "15.12Y": 131,
+   "14.29Y": 131
+  }
+ },
+ "13.93Z": {
+  "label": "Fabrication de tapis et moquettes",
+  "official": [
+   "13.93Y"
+  ],
+  "observed": {
+   "13.93Y": 273
+  }
+ },
+ "13.94Z": {
+  "label": "Fabrication de ficelles, cordes et filets",
+  "official": [
+   "13.94Y"
+  ],
+  "observed": {
+   "13.94Y": 177
+  }
+ },
+ "13.95Z": {
+  "label": "Fabrication de non-tissés, sauf habillement",
+  "official": [
+   "13.95Y"
+  ],
+  "observed": {
+   "13.95Y": 53
+  }
+ },
+ "13.96Z": {
+  "label": "Fabrication d'autres textiles techniques et industriels",
+  "official": [
+   "13.96Y"
+  ],
+  "observed": {
+   "13.96Y": 316
+  }
+ },
+ "13.99Z": {
+  "label": "Fabrication d'autres textiles n.c.a.",
+  "official": [
+   "13.99Y"
+  ],
+  "observed": {
+   "13.99Y": 3006
+  }
+ },
+ "14.11Z": {
+  "label": "Fabrication de vêtements en cuir",
+  "official": [
+   "14.24Y"
+  ],
+  "observed": {
+   "14.24Y": 152
+  }
+ },
+ "14.12Z": {
+  "label": "Fabrication de vêtements de travail",
+  "official": [
+   "14.23Y"
+  ],
+  "observed": {
+   "14.23Y": 95
+  }
+ },
+ "14.13Z": {
+  "label": "Fabrication de vêtements de dessus",
+  "official": [
+   "14.21Y",
+   "14.10Y"
+  ],
+  "observed": {
+   "14.21Y": 17823,
+   "14.10Y": 6200
+  }
+ },
+ "14.14Z": {
+  "label": "Fabrication de vêtements de dessous",
+  "official": [
+   "14.21Y",
+   "14.10Y",
+   "14.22Y"
+  ],
+  "observed": {
+   "14.21Y": 261,
+   "14.10Y": 84,
+   "14.22Y": 68
+  }
+ },
+ "14.19Z": {
+  "label": "Fabrication d'autres vêtements et accessoires",
+  "official": [
+   "14.29Y",
+   "14.10Y",
+   "14.21Y",
+   "14.22Y"
+  ],
+  "observed": {
+   "14.29Y": 9438,
+   "14.10Y": 1218,
+   "14.21Y": 515,
+   "14.22Y": 25,
+   "13.99Y": 145,
+   "15.12Y": 126
+  }
+ },
+ "14.20Z": {
+  "label": "Fabrication d'articles en fourrure",
+  "official": [
+   "14.24Y"
+  ],
+  "observed": {
+   "14.24Y": 65
+  }
+ },
+ "14.31Z": {
+  "label": "Fabrication d'articles chaussants à mailles",
+  "official": [
+   "14.10Y"
+  ],
+  "observed": {
+   "14.10Y": 39
+  }
+ },
+ "14.39Z": {
+  "label": "Fabrication d'autres articles à mailles",
+  "official": [
+   "14.10Y"
+  ],
+  "observed": {
+   "14.10Y": 3814
+  }
+ },
+ "15.11Z": {
+  "label": "Apprêt et tannage des cuirs ; préparation et teinture des fourrures",
+  "official": [
+   "15.11Y"
+  ],
+  "observed": {
+   "15.11Y": 130
+  }
+ },
+ "15.12Z": {
+  "label": "Fabrication d'articles de voyage, de maroquinerie et de sellerie",
+  "official": [
+   "15.12Y"
+  ],
+  "observed": {
+   "15.12Y": 6736
+  }
+ },
+ "15.20Z": {
+  "label": "Fabrication de chaussures",
+  "official": [
+   "15.20Y"
+  ],
+  "observed": {
+   "15.20Y": 593
+  }
+ },
+ "16.10A": {
+  "label": "Sciage et rabotage du bois, hors imprégnation",
+  "official": [
+   "16.11Y"
+  ],
+  "observed": {
+   "16.11Y": 3093
+  }
+ },
+ "16.10B": {
+  "label": "Imprégnation du bois",
+  "official": [
+   "16.12Y"
+  ],
+  "observed": {
+   "16.12Y": 710
+  }
+ },
+ "16.21Z": {
+  "label": "Fabrication de placage et de panneaux de bois",
+  "official": [
+   "16.21Y",
+   "16.27Y"
+  ],
+  "observed": {
+   "16.21Y": 113,
+   "16.27Y": 66
+  }
+ },
+ "16.22Z": {
+  "label": "Fabrication de parquets assemblés",
+  "official": [
+   "16.22Y",
+   "16.27Y"
+  ],
+  "observed": {
+   "16.22Y": 24,
+   "16.27Y": 8
+  }
+ },
+ "16.23Z": {
+  "label": "Fabrication de charpentes et d'autres menuiseries",
+  "official": [
+   "16.23Y",
+   "16.25Y",
+   "16.27Y"
+  ],
+  "observed": {
+   "16.23Y": 3729,
+   "16.25Y": 108,
+   "16.27Y": 25
+  }
+ },
+ "16.24Z": {
+  "label": "Fabrication d'emballages en bois",
+  "official": [
+   "16.24Y",
+   "16.27Y"
+  ],
+  "observed": {
+   "16.24Y": 912,
+   "16.27Y": 13
+  }
+ },
+ "16.29Z": {
+  "label": "Fabrication d'objets divers en bois ; fabrication d'objets en liège, vannerie et sparterie",
+  "official": [
+   "16.28Y",
+   "16.27Y",
+   "16.26Y",
+   "15.20Y"
+  ],
+  "observed": {
+   "16.28Y": 13249,
+   "16.27Y": 37,
+   "16.26Y": 32,
+   "15.20Y": 3
+  }
+ },
+ "17.11Z": {
+  "label": "Fabrication de pâte à papier",
+  "official": [
+   "17.11Y"
+  ],
+  "observed": {
+   "17.11Y": 21
+  }
+ },
+ "17.12Z": {
+  "label": "Fabrication de papier et de carton",
+  "official": [
+   "17.12Y"
+  ],
+  "observed": {
+   "17.12Y": 262
+  }
+ },
+ "17.21A": {
+  "label": "Fabrication de carton ondulé",
+  "official": [
+   "17.21Y"
+  ],
+  "observed": {
+   "17.21Y": 182
+  }
+ },
+ "17.21B": {
+  "label": "Fabrication de cartonnages",
+  "official": [
+   "17.21Y"
+  ],
+  "observed": {
+   "17.21Y": 436
+  }
+ },
+ "17.21C": {
+  "label": "Fabrication d'emballages en papier",
+  "official": [
+   "17.21Y"
+  ],
+  "observed": {
+   "17.21Y": 107
+  }
+ },
+ "17.22Z": {
+  "label": "Fabrication d'articles en papier à usage sanitaire ou domestique",
+  "official": [
+   "17.22Y"
+  ],
+  "observed": {
+   "17.22Y": 92
+  }
+ },
+ "17.23Z": {
+  "label": "Fabrication d'articles de papeterie",
+  "official": [
+   "17.23Y"
+  ],
+  "observed": {
+   "17.23Y": 1895
+  }
+ },
+ "17.24Z": {
+  "label": "Fabrication de papiers peints",
+  "official": [
+   "17.24Y"
+  ],
+  "observed": {
+   "17.24Y": 43
+  }
+ },
+ "17.29Z": {
+  "label": "Fabrication d'autres articles en papier ou en carton",
+  "official": [
+   "17.25Y"
+  ],
+  "observed": {
+   "17.25Y": 1798
+  }
+ },
+ "18.11Z": {
+  "label": "Imprimerie de journaux",
+  "official": [
+   "18.11Y"
+  ],
+  "observed": {
+   "18.11Y": 131
+  }
+ },
+ "18.12Z": {
+  "label": "Autre imprimerie (labeur)",
+  "official": [
+   "18.12Y",
+   "13.30Y"
+  ],
+  "observed": {
+   "18.12Y": 8360,
+   "13.30Y": 679,
+   "18.13Y": 320
+  }
+ },
+ "18.13Z": {
+  "label": "Activités de pré-presse",
+  "official": [
+   "18.13Y"
+  ],
+  "observed": {
+   "18.13Y": 15394,
+   "74.12Y": 314
+  }
+ },
+ "18.14Z": {
+  "label": "Reliure et activités connexes",
+  "official": [
+   "18.14Y"
+  ],
+  "observed": {
+   "18.14Y": 841
+  }
+ },
+ "18.20Z": {
+  "label": "Reproduction d'enregistrements",
+  "official": [
+   "18.20Y"
+  ],
+  "observed": {
+   "18.20Y": 460
+  }
+ },
+ "19.10Z": {
+  "label": "Cokéfaction",
+  "official": [
+   "19.10Y"
+  ],
+  "observed": {
+   "19.10Y": 1
+  }
+ },
+ "19.20Z": {
+  "label": "Raffinage du pétrole",
+  "official": [
+   "19.20Y"
+  ],
+  "observed": {
+   "19.20Y": 68
+  }
+ },
+ "20.11Z": {
+  "label": "Fabrication de gaz industriels",
+  "official": [
+   "20.11Y",
+   "20.14Y"
+  ],
+  "observed": {
+   "20.11Y": 88,
+   "20.14Y": 0
+  }
+ },
+ "20.12Z": {
+  "label": "Fabrication de colorants et de pigments",
+  "official": [
+   "20.12Y"
+  ],
+  "observed": {
+   "20.12Y": 76
+  }
+ },
+ "20.13A": {
+  "label": "Enrichissement et retraitement de matières nucléaires",
+  "official": [
+   "20.13Y"
+  ],
+  "observed": {
+   "20.13Y": 5
+  }
+ },
+ "20.13B": {
+  "label": "Fabrication d'autres produits chimiques inorganiques de base n.c.a.",
+  "official": [
+   "20.13Y"
+  ],
+  "observed": {
+   "20.13Y": 89
+  }
+ },
+ "20.14Z": {
+  "label": "Fabrication d'autres produits chimiques organiques de base",
+  "official": [
+   "20.14Y",
+   "20.51Y"
+  ],
+  "observed": {
+   "20.14Y": 288,
+   "20.51Y": 50
+  }
+ },
+ "20.15Z": {
+  "label": "Fabrication de produits azotés et d'engrais",
+  "official": [
+   "20.15Y"
+  ],
+  "observed": {
+   "20.15Y": 179
+  }
+ },
+ "20.16Z": {
+  "label": "Fabrication de matières plastiques de base",
+  "official": [
+   "20.16Y"
+  ],
+  "observed": {
+   "20.16Y": 369
+  }
+ },
+ "20.17Z": {
+  "label": "Fabrication de caoutchouc synthétique",
+  "official": [
+   "20.17Y"
+  ],
+  "observed": {
+   "20.17Y": 31
+  }
+ },
+ "20.20Z": {
+  "label": "Fabrication de pesticides et d'autres produits agrochimiques",
+  "official": [
+   "20.20Y"
+  ],
+  "observed": {
+   "20.20Y": 122
+  }
+ },
+ "20.30Z": {
+  "label": "Fabrication de peintures, vernis, encres et mastics",
+  "official": [
+   "20.30Y"
+  ],
+  "observed": {
+   "20.30Y": 388
+  }
+ },
+ "20.41Z": {
+  "label": "Fabrication de savons, détergents et produits d'entretien",
+  "official": [
+   "20.41Y"
+  ],
+  "observed": {
+   "20.41Y": 1330
+  }
+ },
+ "20.42Z": {
+  "label": "Fabrication de parfums et de produits pour la toilette",
+  "official": [
+   "20.42Y"
+  ],
+  "observed": {
+   "20.42Y": 3531
+  }
+ },
+ "20.51Z": {
+  "label": "Fabrication de produits explosifs",
+  "official": [
+   "20.59Y"
+  ],
+  "observed": {
+   "20.59Y": 23
+  }
+ },
+ "20.52Z": {
+  "label": "Fabrication de colles",
+  "official": [
+   "20.59Y"
+  ],
+  "observed": {
+   "20.59Y": 50
+  }
+ },
+ "20.53Z": {
+  "label": "Fabrication d'huiles essentielles",
+  "official": [
+   "20.59Y"
+  ],
+  "observed": {
+   "20.59Y": 365
+  }
+ },
+ "20.59Z": {
+  "label": "Fabrication d'autres produits chimiques n.c.a.",
+  "official": [
+   "20.59Y",
+   "20.51Y"
+  ],
+  "observed": {
+   "20.59Y": 415,
+   "20.51Y": 111
+  }
+ },
+ "20.60Z": {
+  "label": "Fabrication de fibres artificielles ou synthétiques",
+  "official": [
+   "20.60Y"
+  ],
+  "observed": {
+   "20.60Y": 23
+  }
+ },
+ "21.10Z": {
+  "label": "Fabrication de produits pharmaceutiques de base",
+  "official": [
+   "21.10Y"
+  ],
+  "observed": {
+   "21.10Y": 202
+  }
+ },
+ "21.20Z": {
+  "label": "Fabrication de préparations pharmaceutiques",
+  "official": [
+   "21.20Y"
+  ],
+  "observed": {
+   "21.20Y": 492
+  }
+ },
+ "22.11Z": {
+  "label": "Fabrication et rechapage de pneumatiques",
+  "official": [
+   "22.11Y"
+  ],
+  "observed": {
+   "22.11Y": 78
+  }
+ },
+ "22.19Z": {
+  "label": "Fabrication d'autres articles en caoutchouc",
+  "official": [
+   "22.12Y",
+   "15.20Y"
+  ],
+  "observed": {
+   "22.12Y": 404,
+   "15.20Y": 1
+  }
+ },
+ "22.21Z": {
+  "label": "Fabrication de plaques, feuilles, tubes et profilés en matières plastiques",
+  "official": [
+   "22.21Y",
+   "22.25Y"
+  ],
+  "observed": {
+   "22.21Y": 357,
+   "22.25Y": 14
+  }
+ },
+ "22.22Z": {
+  "label": "Fabrication d'emballages en matières plastiques",
+  "official": [
+   "22.22Y",
+   "22.25Y"
+  ],
+  "observed": {
+   "22.22Y": 615,
+   "22.25Y": 15
+  }
+ },
+ "22.23Z": {
+  "label": "Fabrication d'éléments en matières plastiques pour la construction",
+  "official": [
+   "22.24Y",
+   "22.23Y",
+   "22.25Y",
+   "23.66Y"
+  ],
+  "observed": {
+   "22.24Y": 478,
+   "22.23Y": 127,
+   "22.25Y": 73,
+   "23.66Y": 0
+  }
+ },
+ "22.29A": {
+  "label": "Fabrication de pièces techniques à base de matières plastiques",
+  "official": [
+   "22.25Y",
+   "15.20Y"
+  ],
+  "observed": {
+   "22.25Y": 1834,
+   "15.20Y": 0,
+   "22.26Y": 199
+  }
+ },
+ "22.29B": {
+  "label": "Fabrication de produits de consommation courante en matières plastiques",
+  "official": [
+   "22.26Y",
+   "22.25Y",
+   "22.21Y",
+   "15.20Y"
+  ],
+  "observed": {
+   "22.26Y": 1912,
+   "22.25Y": 638,
+   "22.21Y": 19,
+   "15.20Y": 0,
+   "18.13Y": 293
+  }
+ },
+ "23.11Z": {
+  "label": "Fabrication de verre plat",
+  "official": [
+   "23.11Y"
+  ],
+  "observed": {
+   "23.11Y": 40
+  }
+ },
+ "23.12Z": {
+  "label": "Façonnage et transformation du verre plat",
+  "official": [
+   "23.12Y",
+   "29.32Y"
+  ],
+  "observed": {
+   "23.12Y": 437,
+   "29.32Y": 2
+  }
+ },
+ "23.13Z": {
+  "label": "Fabrication de verre creux",
+  "official": [
+   "23.13Y"
+  ],
+  "observed": {
+   "23.13Y": 719
+  }
+ },
+ "23.14Z": {
+  "label": "Fabrication de fibres de verre",
+  "official": [
+   "23.14Y"
+  ],
+  "observed": {
+   "23.14Y": 30
+  }
+ },
+ "23.19Z": {
+  "label": "Fabrication et façonnage d'autres articles en verre, y compris verre technique",
+  "official": [
+   "23.15Y"
+  ],
+  "observed": {
+   "23.15Y": 1596
+  }
+ },
+ "23.20Z": {
+  "label": "Fabrication de produits réfractaires",
+  "official": [
+   "23.20Y"
+  ],
+  "observed": {
+   "23.20Y": 119
+  }
+ },
+ "23.31Z": {
+  "label": "Fabrication de carreaux en céramique",
+  "official": [
+   "23.31Y"
+  ],
+  "observed": {
+   "23.31Y": 125
+  }
+ },
+ "23.32Z": {
+  "label": "Fabrication de briques, tuiles et produits de construction, en terre cuite",
+  "official": [
+   "23.32Y"
+  ],
+  "observed": {
+   "23.32Y": 149
+  }
+ },
+ "23.41Z": {
+  "label": "Fabrication d'articles céramiques à usage domestique ou ornemental",
+  "official": [
+   "23.41Y"
+  ],
+  "observed": {
+   "23.41Y": 9441
+  }
+ },
+ "23.42Z": {
+  "label": "Fabrication d'appareils sanitaires en céramique",
+  "official": [
+   "23.42Y",
+   "31.00H"
+  ],
+  "observed": {
+   "23.42Y": 11,
+   "31.00H": 10
+  }
+ },
+ "23.43Z": {
+  "label": "Fabrication d'isolateurs et pièces isolantes en céramique",
+  "official": [
+   "23.43Y"
+  ],
+  "observed": {
+   "23.43Y": 9
+  }
+ },
+ "23.44Z": {
+  "label": "Fabrication d'autres produits céramiques à usage technique",
+  "official": [
+   "23.44Y"
+  ],
+  "observed": {
+   "23.44Y": 32
+  }
+ },
+ "23.49Z": {
+  "label": "Fabrication d'autres produits céramiques",
+  "official": [
+   "23.45Y"
+  ],
+  "observed": {
+   "23.45Y": 425
+  }
+ },
+ "23.51Z": {
+  "label": "Fabrication de ciment",
+  "official": [
+   "23.51Y"
+  ],
+  "observed": {
+   "23.51Y": 42
+  }
+ },
+ "23.52Z": {
+  "label": "Fabrication de chaux et plâtre",
+  "official": [
+   "23.52Y"
+  ],
+  "observed": {
+   "23.52Y": 33
+  }
+ },
+ "23.61Z": {
+  "label": "Fabrication d'éléments en béton pour la construction",
+  "official": [
+   "23.61Y"
+  ],
+  "observed": {
+   "23.61Y": 700
+  }
+ },
+ "23.62Z": {
+  "label": "Fabrication d'éléments en plâtre pour la construction",
+  "official": [
+   "23.62Y"
+  ],
+  "observed": {
+   "23.62Y": 30
+  }
+ },
+ "23.63Z": {
+  "label": "Fabrication de béton prêt à l'emploi",
+  "official": [
+   "23.63Y"
+  ],
+  "observed": {
+   "23.63Y": 607
+  }
+ },
+ "23.64Z": {
+  "label": "Fabrication de mortiers et bétons secs",
+  "official": [
+   "23.64Y"
+  ],
+  "observed": {
+   "23.64Y": 41
+  }
+ },
+ "23.65Z": {
+  "label": "Fabrication d'ouvrages en fibre-ciment",
+  "official": [
+   "23.65Y"
+  ],
+  "observed": {
+   "23.65Y": 16
+  }
+ },
+ "23.69Z": {
+  "label": "Fabrication d'autres ouvrages en béton, en ciment ou en plâtre",
+  "official": [
+   "23.66Y",
+   "31.00G",
+   "31.00H",
+   "31.00J"
+  ],
+  "observed": {
+   "23.66Y": 604,
+   "31.00G": 0,
+   "31.00H": 0,
+   "31.00J": 0
+  }
+ },
+ "23.70Z": {
+  "label": "Taille, façonnage et finissage de pierres",
+  "official": [
+   "23.70Y",
+   "31.00G",
+   "31.00H",
+   "31.00J"
+  ],
+  "observed": {
+   "23.70Y": 3896,
+   "31.00G": 0,
+   "31.00H": 0,
+   "31.00J": 0
+  }
+ },
+ "23.91Z": {
+  "label": "Fabrication de produits abrasifs",
+  "official": [
+   "23.91Y"
+  ],
+  "observed": {
+   "23.91Y": 37
+  }
+ },
+ "23.99Z": {
+  "label": "Fabrication d'autres produits minéraux non métalliques n.c.a.",
+  "official": [
+   "23.99Y"
+  ],
+  "observed": {
+   "23.99Y": 485
+  }
+ },
+ "24.10Z": {
+  "label": "Sidérurgie",
+  "official": [
+   "24.10Y"
+  ],
+  "observed": {
+   "24.10Y": 156
+  }
+ },
+ "24.20Z": {
+  "label": "Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",
+  "official": [
+   "24.20Y"
+  ],
+  "observed": {
+   "24.20Y": 368
+  }
+ },
+ "24.31Z": {
+  "label": "Étirage à froid de barres",
+  "official": [
+   "24.31Y"
+  ],
+  "observed": {
+   "24.31Y": 13
+  }
+ },
+ "24.32Z": {
+  "label": "Laminage à froid de feuillards",
+  "official": [
+   "24.32Y"
+  ],
+  "observed": {
+   "24.32Y": 11
+  }
+ },
+ "24.33Z": {
+  "label": "Profilage à froid par formage ou pliage",
+  "official": [
+   "24.33Y"
+  ],
+  "observed": {
+   "24.33Y": 219
+  }
+ },
+ "24.34Z": {
+  "label": "Tréfilage à froid",
+  "official": [
+   "24.34Y"
+  ],
+  "observed": {
+   "24.34Y": 21
+  }
+ },
+ "24.41Z": {
+  "label": "Production de métaux précieux",
+  "official": [
+   "24.41Y"
+  ],
+  "observed": {
+   "24.41Y": 30
+  }
+ },
+ "24.42Z": {
+  "label": "Métallurgie de l'aluminium",
+  "official": [
+   "24.42Y"
+  ],
+  "observed": {
+   "24.42Y": 156
+  }
+ },
+ "24.43Z": {
+  "label": "Métallurgie du plomb, du zinc ou de l'étain",
+  "official": [
+   "24.43Y"
+  ],
+  "observed": {
+   "24.43Y": 40
+  }
+ },
+ "24.44Z": {
+  "label": "Métallurgie du cuivre",
+  "official": [
+   "24.44Y"
+  ],
+  "observed": {
+   "24.44Y": 31
+  }
+ },
+ "24.45Z": {
+  "label": "Métallurgie des autres métaux non ferreux",
+  "official": [
+   "24.45Y",
+   "38.21Y"
+  ],
+  "observed": {
+   "24.45Y": 180,
+   "38.21Y": 0
+  }
+ },
+ "24.46Z": {
+  "label": "Élaboration et transformation de matières nucléaires",
+  "official": [
+   "24.46Y"
+  ],
+  "observed": {
+   "24.46Y": 10
+  }
+ },
+ "24.51Z": {
+  "label": "Fonderie de fonte",
+  "official": [
+   "24.51Y"
+  ],
+  "observed": {
+   "24.51Y": 81
+  }
+ },
+ "24.52Z": {
+  "label": "Fonderie d'acier",
+  "official": [
+   "24.52Y"
+  ],
+  "observed": {
+   "24.52Y": 64
+  }
+ },
+ "24.53Z": {
+  "label": "Fonderie de métaux légers",
+  "official": [
+   "24.53Y",
+   "24.54Y"
+  ],
+  "observed": {
+   "24.53Y": 109,
+   "24.54Y": 60
+  }
+ },
+ "24.54Z": {
+  "label": "Fonderie d'autres métaux non ferreux",
+  "official": [
+   "24.54Y"
+  ],
+  "observed": {
+   "24.54Y": 181
+  }
+ },
+ "25.11Z": {
+  "label": "Fabrication de structures métalliques et de parties de structures",
+  "official": [
+   "25.11Y"
+  ],
+  "observed": {
+   "25.11Y": 5942
+  }
+ },
+ "25.12Z": {
+  "label": "Fabrication de portes et fenêtres en métal",
+  "official": [
+   "25.12Y"
+  ],
+  "observed": {
+   "25.12Y": 2153
+  }
+ },
+ "25.21Z": {
+  "label": "Fabrication de radiateurs et de chaudières pour le chauffage central",
+  "official": [
+   "28.21Y",
+   "25.21Y"
+  ],
+  "observed": {
+   "28.21Y": 40,
+   "25.21Y": 37
+  }
+ },
+ "25.29Z": {
+  "label": "Fabrication d'autres réservoirs, citernes et conteneurs métalliques",
+  "official": [
+   "25.22Y"
+  ],
+  "observed": {
+   "25.22Y": 128
+  }
+ },
+ "25.30Z": {
+  "label": "Fabrication de générateurs de vapeur, à l'exception des chaudières pour le chauffage central",
+  "official": [
+   "25.21Y"
+  ],
+  "observed": {
+   "25.21Y": 52
+  }
+ },
+ "25.40Z": {
+  "label": "Fabrication d'armes et de munitions",
+  "official": [
+   "25.30Y"
+  ],
+  "observed": {
+   "25.30Y": 201
+  }
+ },
+ "25.50A": {
+  "label": "Forge, estampage, matriçage ; métallurgie des poudres",
+  "official": [
+   "25.40Y"
+  ],
+  "observed": {
+   "25.40Y": 1890
+  }
+ },
+ "25.50B": {
+  "label": "Découpage, emboutissage",
+  "official": [
+   "25.40Y"
+  ],
+  "observed": {
+   "25.40Y": 1323
+  }
+ },
+ "25.61Z": {
+  "label": "Traitement et revêtement des métaux",
+  "official": [
+   "25.51Y",
+   "25.52Y",
+   "25.53Y"
+  ],
+  "observed": {
+   "25.51Y": 2234,
+   "25.52Y": 322,
+   "25.53Y": 212
+  }
+ },
+ "25.62A": {
+  "label": "Décolletage",
+  "official": [
+   "25.53Y"
+  ],
+  "observed": {
+   "25.53Y": 469
+  }
+ },
+ "25.62B": {
+  "label": "Mécanique industrielle",
+  "official": [
+   "25.53Y"
+  ],
+  "observed": {
+   "25.53Y": 7692
+  }
+ },
+ "25.71Z": {
+  "label": "Fabrication de coutellerie",
+  "official": [
+   "25.61Y"
+  ],
+  "observed": {
+   "25.61Y": 1620
+  }
+ },
+ "25.72Z": {
+  "label": "Fabrication de serrures et de ferrures",
+  "official": [
+   "25.62Y"
+  ],
+  "observed": {
+   "25.62Y": 418
+  }
+ },
+ "25.73A": {
+  "label": "Fabrication de moules et modèles",
+  "official": [
+   "25.63Y"
+  ],
+  "observed": {
+   "25.63Y": 558
+  }
+ },
+ "25.73B": {
+  "label": "Fabrication d'autres outillages",
+  "official": [
+   "25.63Y"
+  ],
+  "observed": {
+   "25.63Y": 613
+  }
+ },
+ "25.91Z": {
+  "label": "Fabrication de fûts et emballages métalliques similaires",
+  "official": [
+   "25.91Y"
+  ],
+  "observed": {
+   "25.91Y": 13
+  }
+ },
+ "25.92Z": {
+  "label": "Fabrication d'emballages métalliques légers",
+  "official": [
+   "25.92Y"
+  ],
+  "observed": {
+   "25.92Y": 66
+  }
+ },
+ "25.93Z": {
+  "label": "Fabrication d'articles en fils métalliques, de chaînes et de ressorts",
+  "official": [
+   "25.93Y"
+  ],
+  "observed": {
+   "25.93Y": 390
+  }
+ },
+ "25.94Z": {
+  "label": "Fabrication de vis et de boulons",
+  "official": [
+   "25.94Y"
+  ],
+  "observed": {
+   "25.94Y": 123
+  }
+ },
+ "25.99A": {
+  "label": "Fabrication d'articles métalliques ménagers",
+  "official": [
+   "25.99Y"
+  ],
+  "observed": {
+   "25.99Y": 201
+  }
+ },
+ "25.99B": {
+  "label": "Fabrication d'autres articles métalliques",
+  "official": [
+   "25.99Y"
+  ],
+  "observed": {
+   "25.99Y": 2734
+  }
+ },
+ "26.11Z": {
+  "label": "Fabrication de composants électroniques",
+  "official": [
+   "26.11Y"
+  ],
+  "observed": {
+   "26.11Y": 655
+  }
+ },
+ "26.12Z": {
+  "label": "Fabrication de cartes électroniques assemblées",
+  "official": [
+   "26.12Y"
+  ],
+  "observed": {
+   "26.12Y": 595
+  }
+ },
+ "26.20Z": {
+  "label": "Fabrication d'ordinateurs et d'équipements périphériques",
+  "official": [
+   "26.40Y",
+   "26.20Y"
+  ],
+  "observed": {
+   "26.40Y": 357,
+   "26.20Y": 74
+  }
+ },
+ "26.30Z": {
+  "label": "Fabrication d'équipements de communication",
+  "official": [
+   "26.51Y",
+   "26.30Y"
+  ],
+  "observed": {
+   "26.51Y": 343,
+   "26.30Y": 99
+  }
+ },
+ "26.40Z": {
+  "label": "Fabrication de produits électroniques grand public",
+  "official": [
+   "26.40Y"
+  ],
+  "observed": {
+   "26.40Y": 758
+  }
+ },
+ "26.51A": {
+  "label": "Fabrication d'équipements d'aide à la navigation",
+  "official": [
+   "26.51Y"
+  ],
+  "observed": {
+   "26.51Y": 117
+  }
+ },
+ "26.51B": {
+  "label": "Fabrication d'instrumentation scientifique et technique",
+  "official": [
+   "26.51Y"
+  ],
+  "observed": {
+   "26.51Y": 892
+  }
+ },
+ "26.52Z": {
+  "label": "Horlogerie",
+  "official": [
+   "26.52Y"
+  ],
+  "observed": {
+   "26.52Y": 446
+  }
+ },
+ "26.60Z": {
+  "label": "Fabrication d'équipements d'irradiation médicale, d'équipements électromédicaux et électrothérapeutiques",
+  "official": [
+   "26.60Y"
+  ],
+  "observed": {
+   "26.60Y": 183
+  }
+ },
+ "26.70Z": {
+  "label": "Fabrication de matériels optique et photographique",
+  "official": [
+   "26.70Y"
+  ],
+  "observed": {
+   "26.70Y": 249
+  }
+ },
+ "26.80Z": {
+  "label": "Fabrication de supports magnétiques et optiques",
+  "official": [
+   "26.70Y"
+  ],
+  "observed": {
+   "26.70Y": 25
+  }
+ },
+ "27.11Z": {
+  "label": "Fabrication de moteurs, génératrices et transformateurs électriques",
+  "official": [
+   "27.11Y",
+   "29.10Y"
+  ],
+  "observed": {
+   "27.11Y": 259,
+   "29.10Y": 1
+  }
+ },
+ "27.12Z": {
+  "label": "Fabrication de matériel de distribution et de commande électrique",
+  "official": [
+   "27.12Y",
+   "27.90Y"
+  ],
+  "observed": {
+   "27.12Y": 538,
+   "27.90Y": 2
+  }
+ },
+ "27.20Z": {
+  "label": "Fabrication de piles et d'accumulateurs électriques",
+  "official": [
+   "27.20Y"
+  ],
+  "observed": {
+   "27.20Y": 132
+  }
+ },
+ "27.31Z": {
+  "label": "Fabrication de câbles de fibres optiques",
+  "official": [
+   "27.31Y"
+  ],
+  "observed": {
+   "27.31Y": 49
+  }
+ },
+ "27.32Z": {
+  "label": "Fabrication d'autres fils et câbles électroniques ou électriques",
+  "official": [
+   "27.32Y"
+  ],
+  "observed": {
+   "27.32Y": 149
+  }
+ },
+ "27.33Z": {
+  "label": "Fabrication de matériel d'installation électrique",
+  "official": [
+   "27.33Y"
+  ],
+  "observed": {
+   "27.33Y": 213
+  }
+ },
+ "27.40Z": {
+  "label": "Fabrication d'appareils d'éclairage électrique",
+  "official": [
+   "27.40Y"
+  ],
+  "observed": {
+   "27.40Y": 1857
+  }
+ },
+ "27.51Z": {
+  "label": "Fabrication d'appareils électroménagers",
+  "official": [
+   "27.51Y"
+  ],
+  "observed": {
+   "27.51Y": 148
+  }
+ },
+ "27.52Z": {
+  "label": "Fabrication d'appareils ménagers non électriques",
+  "official": [
+   "27.52Y"
+  ],
+  "observed": {
+   "27.52Y": 106
+  }
+ },
+ "27.90Z": {
+  "label": "Fabrication d'autres matériels électriques",
+  "official": [
+   "29.31Y",
+   "27.90Y",
+   "27.11Y",
+   "32.99Y"
+  ],
+  "observed": {
+   "29.31Y": 480,
+   "27.90Y": 187,
+   "27.11Y": 12,
+   "32.99Y": 0
+  }
+ },
+ "28.11Z": {
+  "label": "Fabrication de moteurs et turbines, à l'exception des moteurs d'avions et de véhicules",
+  "official": [
+   "28.11Y",
+   "29.32Y",
+   "30.91Y"
+  ],
+  "observed": {
+   "28.11Y": 71,
+   "29.32Y": 40,
+   "30.91Y": 34
+  }
+ },
+ "28.12Z": {
+  "label": "Fabrication d'équipements hydrauliques et pneumatiques",
+  "official": [
+   "28.12Y"
+  ],
+  "observed": {
+   "28.12Y": 367
+  }
+ },
+ "28.13Z": {
+  "label": "Fabrication d'autres pompes et compresseurs",
+  "official": [
+   "28.13H",
+   "28.13G"
+  ],
+  "observed": {
+   "28.13H": 142,
+   "28.13G": 58
+  }
+ },
+ "28.14Z": {
+  "label": "Fabrication d'autres articles de robinetterie",
+  "official": [
+   "28.14Y"
+  ],
+  "observed": {
+   "28.14Y": 158
+  }
+ },
+ "28.15Z": {
+  "label": "Fabrication d'engrenages et d'organes mécaniques de transmission",
+  "official": [
+   "28.15Y"
+  ],
+  "observed": {
+   "28.15Y": 128
+  }
+ },
+ "28.21Z": {
+  "label": "Fabrication de fours et brûleurs",
+  "official": [
+   "28.21Y",
+   "28.25Y"
+  ],
+  "observed": {
+   "28.21Y": 74,
+   "28.25Y": 41
+  }
+ },
+ "28.22Z": {
+  "label": "Fabrication de matériel de levage et de manutention",
+  "official": [
+   "28.22Y"
+  ],
+  "observed": {
+   "28.22Y": 638
+  }
+ },
+ "28.23Z": {
+  "label": "Fabrication de machines et d'équipements de bureau (à l'exception des ordinateurs et équipements périphériques)",
+  "official": [
+   "28.23Y",
+   "26.20Y"
+  ],
+  "observed": {
+   "28.23Y": 20,
+   "26.20Y": 16
+  }
+ },
+ "28.24Z": {
+  "label": "Fabrication d'outillage portatif à moteur incorporé",
+  "official": [
+   "28.24Y"
+  ],
+  "observed": {
+   "28.24Y": 15
+  }
+ },
+ "28.25Z": {
+  "label": "Fabrication d'équipements aérauliques et frigorifiques industriels",
+  "official": [
+   "28.25Y",
+   "29.32Y"
+  ],
+  "observed": {
+   "28.25Y": 843,
+   "29.32Y": 15
+  }
+ },
+ "28.29A": {
+  "label": "Fabrication d'équipements d'emballage, de conditionnement et de pesage",
+  "official": [
+   "28.29Y"
+  ],
+  "observed": {
+   "28.29Y": 220
+  }
+ },
+ "28.29B": {
+  "label": "Fabrication d'autres machines d'usage général",
+  "official": [
+   "28.29Y",
+   "28.93Y"
+  ],
+  "observed": {
+   "28.29Y": 670,
+   "28.93Y": 7
+  }
+ },
+ "28.30Z": {
+  "label": "Fabrication de machines agricoles et forestières",
+  "official": [
+   "28.30Y"
+  ],
+  "observed": {
+   "28.30Y": 673
+  }
+ },
+ "28.41Z": {
+  "label": "Fabrication de machines-outils pour le travail des métaux",
+  "official": [
+   "28.41Y",
+   "28.97Y"
+  ],
+  "observed": {
+   "28.41Y": 229,
+   "28.97Y": 1
+  }
+ },
+ "28.49Z": {
+  "label": "Fabrication d'autres machines-outils",
+  "official": [
+   "28.41Y",
+   "28.42Y",
+   "27.90Y"
+  ],
+  "observed": {
+   "28.41Y": 160,
+   "28.42Y": 35,
+   "27.90Y": 1
+  }
+ },
+ "28.91Z": {
+  "label": "Fabrication de machines pour la métallurgie",
+  "official": [
+   "28.91Y"
+  ],
+  "observed": {
+   "28.91Y": 51
+  }
+ },
+ "28.92Z": {
+  "label": "Fabrication de machines pour l'extraction ou la construction",
+  "official": [
+   "28.92Y",
+   "28.30Y"
+  ],
+  "observed": {
+   "28.92Y": 125,
+   "28.30Y": 1
+  }
+ },
+ "28.93Z": {
+  "label": "Fabrication de machines pour l'industrie agro-alimentaire",
+  "official": [
+   "28.93Y"
+  ],
+  "observed": {
+   "28.93Y": 444
+  }
+ },
+ "28.94Z": {
+  "label": "Fabrication de machines pour les industries textiles",
+  "official": [
+   "28.94Y"
+  ],
+  "observed": {
+   "28.94Y": 66
+  }
+ },
+ "28.95Z": {
+  "label": "Fabrication de machines pour les industries du papier et du carton",
+  "official": [
+   "28.95Y",
+   "28.97Y"
+  ],
+  "observed": {
+   "28.95Y": 38,
+   "28.97Y": 12
+  }
+ },
+ "28.96Z": {
+  "label": "Fabrication de machines pour le travail du caoutchouc ou des plastiques",
+  "official": [
+   "28.96Y",
+   "28.97Y"
+  ],
+  "observed": {
+   "28.96Y": 53,
+   "28.97Y": 29
+  }
+ },
+ "28.99A": {
+  "label": "Fabrication de machines d'imprimerie",
+  "official": [
+   "28.99Y"
+  ],
+  "observed": {
+   "28.99Y": 50
+  }
+ },
+ "28.99B": {
+  "label": "Fabrication d'autres machines spécialisées",
+  "official": [
+   "28.99Y",
+   "28.97Y"
+  ],
+  "observed": {
+   "28.99Y": 1106,
+   "28.97Y": 76
+  }
+ },
+ "29.10Z": {
+  "label": "Construction de véhicules automobiles",
+  "official": [
+   "29.10Y"
+  ],
+  "observed": {
+   "29.10Y": 456
+  }
+ },
+ "29.20Z": {
+  "label": "Fabrication de carrosseries et remorques",
+  "official": [
+   "29.20Y"
+  ],
+  "observed": {
+   "29.20Y": 1964
+  }
+ },
+ "29.31Z": {
+  "label": "Fabrication d'équipements électriques et électroniques automobiles",
+  "official": [
+   "29.31Y"
+  ],
+  "observed": {
+   "29.31Y": 183
+  }
+ },
+ "29.32Z": {
+  "label": "Fabrication d'autres équipements automobiles",
+  "official": [
+   "29.32Y"
+  ],
+  "observed": {
+   "29.32Y": 964
+  }
+ },
+ "30.11Z": {
+  "label": "Construction de navires et de structures flottantes",
+  "official": [
+   "30.11Y",
+   "30.13Y"
+  ],
+  "observed": {
+   "30.11Y": 364,
+   "30.13Y": 20
+  }
+ },
+ "30.12Z": {
+  "label": "Construction de bateaux de plaisance",
+  "official": [
+   "30.12Y"
+  ],
+  "observed": {
+   "30.12Y": 629
+  }
+ },
+ "30.20Z": {
+  "label": "Construction de locomotives et d'autre matériel ferroviaire roulant",
+  "official": [
+   "30.20Y"
+  ],
+  "observed": {
+   "30.20Y": 74
+  }
+ },
+ "30.30Z": {
+  "label": "Construction aéronautique et spatiale",
+  "official": [
+   "30.31Y",
+   "30.32Y"
+  ],
+  "observed": {
+   "30.31Y": 371,
+   "30.32Y": 122
+  }
+ },
+ "30.40Z": {
+  "label": "Construction de véhicules militaires de combat",
+  "official": [
+   "30.40Y"
+  ],
+  "observed": {
+   "30.40Y": 5
+  }
+ },
+ "30.91Z": {
+  "label": "Fabrication de motocycles",
+  "official": [
+   "30.91Y",
+   "30.92Y"
+  ],
+  "observed": {
+   "30.91Y": 137,
+   "30.92Y": 19
+  }
+ },
+ "30.92Z": {
+  "label": "Fabrication de bicyclettes et de véhicules pour invalides",
+  "official": [
+   "30.92Y"
+  ],
+  "observed": {
+   "30.92Y": 354
+  }
+ },
+ "30.99Z": {
+  "label": "Fabrication d'autres équipements de transport n.c.a.",
+  "official": [
+   "30.99Y"
+  ],
+  "observed": {
+   "30.99Y": 50
+  }
+ },
+ "31.01Z": {
+  "label": "Fabrication de meubles de bureau et de magasin",
+  "official": [
+   "31.00J",
+   "31.00G"
+  ],
+  "observed": {
+   "31.00J": 625,
+   "31.00G": 347
+  }
+ },
+ "31.02Z": {
+  "label": "Fabrication de meubles de cuisine",
+  "official": [
+   "31.00H",
+   "31.00G",
+   "31.00J"
+  ],
+  "observed": {
+   "31.00H": 962,
+   "31.00G": 3,
+   "31.00J": 2
+  }
+ },
+ "31.03Z": {
+  "label": "Fabrication de matelas",
+  "official": [
+   "31.00J"
+  ],
+  "observed": {
+   "31.00J": 194
+  }
+ },
+ "31.09A": {
+  "label": "Fabrication de sièges d'ameublement d'intérieur",
+  "official": [
+   "31.00J",
+   "31.00G"
+  ],
+  "observed": {
+   "31.00J": 901,
+   "31.00G": 14
+  }
+ },
+ "31.09B": {
+  "label": "Fabrication d'autres meubles et industries connexes de l'ameublement",
+  "official": [
+   "31.00J",
+   "31.00G",
+   "31.00H"
+  ],
+  "observed": {
+   "31.00J": 13527,
+   "31.00G": 692,
+   "31.00H": 379,
+   "43.32G": 229,
+   "95.24Y": 166
+  }
+ },
+ "32.11Z": {
+  "label": "Frappe de monnaie",
+  "official": [
+   "32.11Y"
+  ],
+  "observed": {
+   "32.11Y": 8
+  }
+ },
+ "32.12Z": {
+  "label": "Fabrication d'articles de joaillerie et bijouterie",
+  "official": [
+   "32.12Y"
+  ],
+  "observed": {
+   "32.12Y": 5145
+  }
+ },
+ "32.13Z": {
+  "label": "Fabrication d'articles de bijouterie fantaisie et articles similaires",
+  "official": [
+   "32.13Y"
+  ],
+  "observed": {
+   "32.13Y": 27891
+  }
+ },
+ "32.20Z": {
+  "label": "Fabrication d'instruments de musique",
+  "official": [
+   "32.20Y"
+  ],
+  "observed": {
+   "32.20Y": 2305
+  }
+ },
+ "32.30Z": {
+  "label": "Fabrication d'articles de sport",
+  "official": [
+   "32.30Y",
+   "32.99Y"
+  ],
+  "observed": {
+   "32.30Y": 1317,
+   "32.99Y": 15
+  }
+ },
+ "32.40Z": {
+  "label": "Fabrication de jeux et jouets",
+  "official": [
+   "32.40Y"
+  ],
+  "observed": {
+   "32.40Y": 2669
+  }
+ },
+ "32.50A": {
+  "label": "Fabrication de matériel médico-chirurgical et dentaire",
+  "official": [
+   "32.50Y",
+   "26.60Y",
+   "20.59Y"
+  ],
+  "observed": {
+   "32.50Y": 6950,
+   "26.60Y": 337,
+   "20.59Y": 0
+  }
+ },
+ "32.50B": {
+  "label": "Fabrication de lunettes",
+  "official": [
+   "32.50Y"
+  ],
+  "observed": {
+   "32.50Y": 569
+  }
+ },
+ "32.91Z": {
+  "label": "Fabrication d'articles de brosserie",
+  "official": [
+   "32.91Y"
+  ],
+  "observed": {
+   "32.91Y": 47
+  }
+ },
+ "32.99Z": {
+  "label": "Autres activités manufacturières n.c.a.",
+  "official": [
+   "32.99Y",
+   "32.50Y"
+  ],
+  "observed": {
+   "32.99Y": 27636,
+   "32.50Y": 32
+  }
+ },
+ "33.11Z": {
+  "label": "Réparation d'ouvrages en métaux",
+  "official": [
+   "33.11Y",
+   "33.17Y",
+   "03.30Y",
+   "33.18H"
+  ],
+  "observed": {
+   "33.11Y": 1747,
+   "33.17Y": 37,
+   "03.30Y": 0,
+   "33.18H": 0
+  }
+ },
+ "33.12Z": {
+  "label": "Réparation de machines et équipements mécaniques",
+  "official": [
+   "33.12Y",
+   "33.15Y",
+   "33.18H",
+   "33.18G"
+  ],
+  "observed": {
+   "33.12Y": 12829,
+   "33.15Y": 12,
+   "33.18H": 4,
+   "33.18G": 3
+  }
+ },
+ "33.13Z": {
+  "label": "Réparation de matériels électroniques et optiques",
+  "official": [
+   "33.13Y"
+  ],
+  "observed": {
+   "33.13Y": 811
+  }
+ },
+ "33.14Z": {
+  "label": "Réparation d'équipements électriques",
+  "official": [
+   "33.14Y"
+  ],
+  "observed": {
+   "33.14Y": 1608
+  }
+ },
+ "33.15Z": {
+  "label": "Réparation et maintenance navale",
+  "official": [
+   "33.15Y",
+   "33.18H"
+  ],
+  "observed": {
+   "33.15Y": 4702,
+   "33.18H": 13
+  }
+ },
+ "33.16Z": {
+  "label": "Réparation et maintenance d'aéronefs et d'engins spatiaux",
+  "official": [
+   "33.16Y",
+   "33.18G"
+  ],
+  "observed": {
+   "33.16Y": 989,
+   "33.18G": 40
+  }
+ },
+ "33.17Z": {
+  "label": "Réparation et maintenance d'autres équipements de transport",
+  "official": [
+   "33.17Y"
+  ],
+  "observed": {
+   "33.17Y": 143
+  }
+ },
+ "33.19Z": {
+  "label": "Réparation d'autres équipements",
+  "official": [
+   "33.19Y",
+   "91.30Y"
+  ],
+  "observed": {
+   "33.19Y": 933,
+   "91.30Y": 2
+  }
+ },
+ "33.20A": {
+  "label": "Installation de structures métalliques, chaudronnées et de tuyauterie",
+  "official": [
+   "33.20Y"
+  ],
+  "observed": {
+   "33.20Y": 7697
+  }
+ },
+ "33.20B": {
+  "label": "Installation de machines et équipements mécaniques",
+  "official": [
+   "33.20Y"
+  ],
+  "observed": {
+   "33.20Y": 3379
+  }
+ },
+ "33.20C": {
+  "label": "Conception d'ensemble et assemblage sur site industriel d'équipements de contrôle des processus industriels",
+  "official": [
+   "33.20Y"
+  ],
+  "observed": {
+   "33.20Y": 1121
+  }
+ },
+ "33.20D": {
+  "label": "Installation d'équipements électriques, de matériels électroniques et optiques ou d'autres matériels",
+  "official": [
+   "33.20Y"
+  ],
+  "observed": {
+   "33.20Y": 2838
+  }
+ },
+ "35.11Z": {
+  "label": "Production d'électricité",
+  "official": [
+   "35.12Y",
+   "35.11Y",
+   "35.16Y"
+  ],
+  "observed": {
+   "35.12Y": 121916,
+   "35.11Y": 19039,
+   "35.16Y": 40
+  }
+ },
+ "35.12Z": {
+  "label": "Transport d'électricité",
+  "official": [
+   "35.13Y"
+  ],
+  "observed": {
+   "35.13Y": 8
+  }
+ },
+ "35.13Z": {
+  "label": "Distribution d'électricité",
+  "official": [
+   "35.14Y"
+  ],
+  "observed": {
+   "35.14Y": 227
+  }
+ },
+ "35.14Z": {
+  "label": "Commerce d'électricité",
+  "official": [
+   "35.40Y",
+   "35.15H",
+   "35.15G"
+  ],
+  "observed": {
+   "35.40Y": 1056,
+   "35.15H": 223,
+   "35.15G": 215
+  }
+ },
+ "35.21Z": {
+  "label": "Production de combustibles gazeux",
+  "official": [
+   "35.21Y"
+  ],
+  "observed": {
+   "35.21Y": 1125
+  }
+ },
+ "35.22Z": {
+  "label": "Distribution de combustibles gazeux par conduites",
+  "official": [
+   "35.22Y"
+  ],
+  "observed": {
+   "35.22Y": 33
+  }
+ },
+ "35.23Z": {
+  "label": "Commerce de combustibles gazeux par conduites",
+  "official": [
+   "35.23Y",
+   "35.40Y"
+  ],
+  "observed": {
+   "35.23Y": 42,
+   "35.40Y": 28
+  }
+ },
+ "35.30Z": {
+  "label": "Production et distribution de vapeur et d'air conditionné",
+  "official": [
+   "35.30Y"
+  ],
+  "observed": {
+   "35.30Y": 725
+  }
+ },
+ "36.00Z": {
+  "label": "Captage, traitement et distribution d'eau",
+  "official": [
+   "36.00Y"
+  ],
+  "observed": {
+   "36.00Y": 2324
+  }
+ },
+ "37.00Z": {
+  "label": "Collecte et traitement des eaux usées",
+  "official": [
+   "37.00Y"
+  ],
+  "observed": {
+   "37.00Y": 2397
+  }
+ },
+ "38.11Z": {
+  "label": "Collecte des déchets non dangereux",
+  "official": [
+   "38.11Y"
+  ],
+  "observed": {
+   "38.11Y": 5149
+  }
+ },
+ "38.12Z": {
+  "label": "Collecte des déchets dangereux",
+  "official": [
+   "38.12Y"
+  ],
+  "observed": {
+   "38.12Y": 267
+  }
+ },
+ "38.21Z": {
+  "label": "Traitement et élimination des déchets non dangereux",
+  "official": [
+   "38.33Y",
+   "38.22Y",
+   "38.21Y",
+   "38.23Y",
+   "38.32Y",
+   "38.31Y"
+  ],
+  "observed": {
+   "38.33Y": 498,
+   "38.22Y": 293,
+   "38.21Y": 205,
+   "38.23Y": 196,
+   "38.32Y": 49,
+   "38.31Y": 11,
+   "38.11Y": 102
+  }
+ },
+ "38.22Z": {
+  "label": "Traitement et élimination des déchets dangereux",
+  "official": [
+   "38.33Y",
+   "38.22Y",
+   "38.23Y",
+   "38.32Y",
+   "38.31Y"
+  ],
+  "observed": {
+   "38.33Y": 90,
+   "38.22Y": 24,
+   "38.23Y": 17,
+   "38.32Y": 16,
+   "38.31Y": 5
+  }
+ },
+ "38.31Z": {
+  "label": "Démantèlement d'épaves",
+  "official": [
+   "38.21Y"
+  ],
+  "observed": {
+   "38.21Y": 795
+  }
+ },
+ "38.32Z": {
+  "label": "Récupération de déchets triés",
+  "official": [
+   "38.21Y",
+   "20.16Y"
+  ],
+  "observed": {
+   "38.21Y": 10213,
+   "20.16Y": 31,
+   "38.11Y": 358
+  }
+ },
+ "39.00Z": {
+  "label": "Dépollution et autres services de gestion des déchets",
+  "official": [
+   "39.00Y"
+  ],
+  "observed": {
+   "39.00Y": 997
+  }
+ },
+ "41.10A": {
+  "label": "Promotion immobilière de logements",
+  "official": [
+   "68.12Y"
+  ],
+  "observed": {
+   "68.12Y": 18991,
+   "68.32G": 196
+  }
+ },
+ "41.10B": {
+  "label": "Promotion immobilière de bureaux",
+  "official": [
+   "68.12Y"
+  ],
+  "observed": {
+   "68.12Y": 1856
+  }
+ },
+ "41.10C": {
+  "label": "Promotion immobilière d'autres bâtiments",
+  "official": [
+   "68.12Y"
+  ],
+  "observed": {
+   "68.12Y": 5104
+  }
+ },
+ "41.10D": {
+  "label": "Supports juridiques de programmes",
+  "official": [
+   "68.32G"
+  ],
+  "observed": {
+   "68.32G": 52305,
+   "68.12Y": 673
+  }
+ },
+ "41.20A": {
+  "label": "Construction de maisons individuelles",
+  "official": [
+   "41.00G",
+   "43.99H"
+  ],
+  "observed": {
+   "41.00G": 34553,
+   "43.99H": 1256
+  }
+ },
+ "41.20B": {
+  "label": "Construction d'autres bâtiments",
+  "official": [
+   "41.00H",
+   "43.99H"
+  ],
+  "observed": {
+   "41.00H": 17032,
+   "43.99H": 385
+  }
+ },
+ "42.11Z": {
+  "label": "Construction de routes et autoroutes",
+  "official": [
+   "43.50Y",
+   "42.11Y"
+  ],
+  "observed": {
+   "43.50Y": 1490,
+   "42.11Y": 347
+  }
+ },
+ "42.12Z": {
+  "label": "Construction de voies ferrées de surface et souterraines",
+  "official": [
+   "42.12Y"
+  ],
+  "observed": {
+   "42.12Y": 266
+  }
+ },
+ "42.13A": {
+  "label": "Construction d'ouvrages d'art",
+  "official": [
+   "42.13G"
+  ],
+  "observed": {
+   "42.13G": 111
+  }
+ },
+ "42.13B": {
+  "label": "Construction et entretien de tunnels",
+  "official": [
+   "42.13H"
+  ],
+  "observed": {
+   "42.13H": 35
+  }
+ },
+ "42.21Z": {
+  "label": "Construction de réseaux pour fluides",
+  "official": [
+   "42.21Y"
+  ],
+  "observed": {
+   "42.21Y": 1173
+  }
+ },
+ "42.22Z": {
+  "label": "Construction de réseaux électriques et de télécommunications",
+  "official": [
+   "42.22Y"
+  ],
+  "observed": {
+   "42.22Y": 1705
+  }
+ },
+ "42.91Z": {
+  "label": "Construction d'ouvrages maritimes et fluviaux",
+  "official": [
+   "42.91Y"
+  ],
+  "observed": {
+   "42.91Y": 462
+  }
+ },
+ "42.99Z": {
+  "label": "Construction d'autres ouvrages de génie civil n.c.a.",
+  "official": [
+   "42.99Y",
+   "68.12Y"
+  ],
+  "observed": {
+   "42.99Y": 11466,
+   "68.12Y": 1979
+  }
+ },
+ "43.11Z": {
+  "label": "Travaux de démolition",
+  "official": [
+   "43.11Y"
+  ],
+  "observed": {
+   "43.11Y": 2731
+  }
+ },
+ "43.12A": {
+  "label": "Travaux de terrassement courants et travaux préparatoires",
+  "official": [
+   "43.12G"
+  ],
+  "observed": {
+   "43.12G": 34135
+  }
+ },
+ "43.12B": {
+  "label": "Travaux de terrassement spécialisés ou de grande masse",
+  "official": [
+   "43.12H"
+  ],
+  "observed": {
+   "43.12H": 1769
+  }
+ },
+ "43.13Z": {
+  "label": "Forages et sondages",
+  "official": [
+   "43.13Y"
+  ],
+  "observed": {
+   "43.13Y": 691
+  }
+ },
+ "43.21A": {
+  "label": "Travaux d'installation électrique dans tous locaux",
+  "official": [
+   "43.21G"
+  ],
+  "observed": {
+   "43.21G": 121031
+  }
+ },
+ "43.21B": {
+  "label": "Travaux d'installation électrique sur la voie publique",
+  "official": [
+   "43.21H"
+  ],
+  "observed": {
+   "43.21H": 314
+  }
+ },
+ "43.22A": {
+  "label": "Travaux d'installation d'eau et de gaz en tous locaux",
+  "official": [
+   "43.22G"
+  ],
+  "observed": {
+   "43.22G": 67333
+  }
+ },
+ "43.22B": {
+  "label": "Travaux d'installation d'équipements thermiques et de climatisation",
+  "official": [
+   "43.22H"
+  ],
+  "observed": {
+   "43.22H": 39047
+  }
+ },
+ "43.29A": {
+  "label": "Travaux d'isolation",
+  "official": [
+   "43.23Y"
+  ],
+  "observed": {
+   "43.23Y": 9970
+  }
+ },
+ "43.29B": {
+  "label": "Autres travaux d'installation n.c.a.",
+  "official": [
+   "43.24Y"
+  ],
+  "observed": {
+   "43.24Y": 6542
+  }
+ },
+ "43.31Z": {
+  "label": "Travaux de plâtrerie",
+  "official": [
+   "43.31Y"
+  ],
+  "observed": {
+   "43.31Y": 48900
+  }
+ },
+ "43.32A": {
+  "label": "Travaux de menuiserie bois et PVC",
+  "official": [
+   "43.32G"
+  ],
+  "observed": {
+   "43.32G": 73532
+  }
+ },
+ "43.32B": {
+  "label": "Travaux de menuiserie métallique et serrurerie",
+  "official": [
+   "43.32H",
+   "43.24Y"
+  ],
+  "observed": {
+   "43.32H": 20843,
+   "43.24Y": 2474,
+   "43.32G": 361
+  }
+ },
+ "43.32C": {
+  "label": "Agencement de lieux de vente",
+  "official": [
+   "43.32H",
+   "43.32G"
+  ],
+  "observed": {
+   "43.32H": 3221,
+   "43.32G": 1545
+  }
+ },
+ "43.33Z": {
+  "label": "Travaux de revêtement des sols et des murs",
+  "official": [
+   "43.33Y"
+  ],
+  "observed": {
+   "43.33Y": 40536
+  }
+ },
+ "43.34Z": {
+  "label": "Travaux de peinture et vitrerie",
+  "official": [
+   "43.34G",
+   "43.34H"
+  ],
+  "observed": {
+   "43.34G": 94461,
+   "43.34H": 506
+  }
+ },
+ "43.39Z": {
+  "label": "Autres travaux de finition",
+  "official": [
+   "43.35Y",
+   "43.31Y",
+   "81.22Y",
+   "43.34G",
+   "43.33Y",
+   "43.32G",
+   "43.32H",
+   "43.23Y",
+   "43.34H"
+  ],
+  "observed": {
+   "43.35Y": 22080,
+   "43.31Y": 3984,
+   "81.22Y": 1258,
+   "43.34G": 470,
+   "43.33Y": 229,
+   "43.32G": 204,
+   "43.32H": 60,
+   "43.23Y": 46,
+   "43.34H": 13
+  }
+ },
+ "43.91A": {
+  "label": "Travaux de charpente",
+  "official": [
+   "43.41G"
+  ],
+  "observed": {
+   "43.41G": 17582
+  }
+ },
+ "43.91B": {
+  "label": "Travaux de couverture par éléments",
+  "official": [
+   "43.41H"
+  ],
+  "observed": {
+   "43.41H": 38424
+  }
+ },
+ "43.99A": {
+  "label": "Travaux d'étanchéification",
+  "official": [
+   "43.41J",
+   "43.42J",
+   "43.23Y"
+  ],
+  "observed": {
+   "43.41J": 3744,
+   "43.42J": 3666,
+   "43.23Y": 742,
+   "43.41H": 177
+  }
+ },
+ "43.99B": {
+  "label": "Travaux de montage de structures métalliques",
+  "official": [
+   "43.42G",
+   "43.99H",
+   "43.50Y",
+   "43.35Y"
+  ],
+  "observed": {
+   "43.42G": 2382,
+   "43.99H": 2063,
+   "43.50Y": 106,
+   "43.35Y": 11
+  }
+ },
+ "43.99C": {
+  "label": "Travaux de maçonnerie générale et gros œuvre de bâtiment",
+  "official": [
+   "43.91Y",
+   "43.99H"
+  ],
+  "observed": {
+   "43.91Y": 139968,
+   "43.99H": 1967
+  }
+ },
+ "43.99D": {
+  "label": "Autres travaux spécialisés de construction",
+  "official": [
+   "43.99H",
+   "42.99Y",
+   "43.50Y",
+   "43.42J",
+   "81.22Y",
+   "43.22H",
+   "43.42H"
+  ],
+  "observed": {
+   "43.99H": 6362,
+   "42.99Y": 3976,
+   "43.50Y": 1662,
+   "43.42J": 362,
+   "81.22Y": 306,
+   "43.22H": 127,
+   "43.42H": 8
+  }
+ },
+ "43.99E": {
+  "label": "Location avec opérateur de matériel de construction",
+  "official": [
+   "43.99G"
+  ],
+  "observed": {
+   "43.99G": 1790
+  }
+ },
+ "45.11Z": {
+  "label": "Commerce de voitures et de véhicules automobiles légers",
+  "official": [
+   "47.81Y",
+   "46.71G",
+   "47.92G",
+   "46.18Y"
+  ],
+  "observed": {
+   "47.81Y": 83366,
+   "46.71G": 4418,
+   "47.92G": 1562,
+   "46.18Y": 620
+  }
+ },
+ "45.19Z": {
+  "label": "Commerce d'autres véhicules automobiles",
+  "official": [
+   "47.81Y",
+   "46.71H",
+   "46.18Y",
+   "47.92G"
+  ],
+  "observed": {
+   "47.81Y": 1116,
+   "46.71H": 620,
+   "46.18Y": 15,
+   "47.92G": 7
+  }
+ },
+ "45.20A": {
+  "label": "Entretien et réparation de véhicules automobiles légers",
+  "official": [
+   "95.31G",
+   "95.40Y"
+  ],
+  "observed": {
+   "95.31G": 106253,
+   "95.40Y": 15
+  }
+ },
+ "45.20B": {
+  "label": "Entretien et réparation d'autres véhicules automobiles",
+  "official": [
+   "95.31H",
+   "95.40Y"
+  ],
+  "observed": {
+   "95.31H": 3129,
+   "95.40Y": 0,
+   "95.31G": 158
+  }
+ },
+ "45.31Z": {
+  "label": "Commerce de gros d'équipements automobiles",
+  "official": [
+   "46.72Y",
+   "46.18Y"
+  ],
+  "observed": {
+   "46.72Y": 4907,
+   "46.18Y": 19
+  }
+ },
+ "45.32Z": {
+  "label": "Commerce de détail d'équipements automobiles",
+  "official": [
+   "47.82Y",
+   "47.92G"
+  ],
+  "observed": {
+   "47.82Y": 10211,
+   "47.92G": 17,
+   "47.81Y": 197,
+   "95.31G": 188
+  }
+ },
+ "45.40Z": {
+  "label": "Commerce et réparation de motocycles",
+  "official": [
+   "95.32Y",
+   "47.83Y",
+   "46.73Y",
+   "47.63Y",
+   "95.29G",
+   "46.18Y",
+   "46.49Y",
+   "47.92G",
+   "95.40Y"
+  ],
+  "observed": {
+   "95.32Y": 4358,
+   "47.83Y": 3646,
+   "46.73Y": 51,
+   "47.63Y": 48,
+   "95.29G": 32,
+   "46.18Y": 17,
+   "46.49Y": 2,
+   "47.92G": 2,
+   "95.40Y": 2,
+   "95.31G": 264
+  }
+ },
+ "46.11Z": {
+  "label": "Intermédiaires du commerce en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis",
+  "official": [
+   "46.11Y"
+  ],
+  "observed": {
+   "46.11Y": 1195
+  }
+ },
+ "46.12A": {
+  "label": "Centrales d'achat de carburant",
+  "official": [
+   "46.12Y"
+  ],
+  "observed": {
+   "46.12Y": 13
+  }
+ },
+ "46.12B": {
+  "label": "Autres intermédiaires du commerce en combustibles, métaux, minéraux et produits chimiques",
+  "official": [
+   "46.12Y"
+  ],
+  "observed": {
+   "46.12Y": 582
+  }
+ },
+ "46.13Z": {
+  "label": "Intermédiaires du commerce en bois et matériaux de construction",
+  "official": [
+   "46.13Y"
+  ],
+  "observed": {
+   "46.13Y": 2032
+  }
+ },
+ "46.14Z": {
+  "label": "Intermédiaires du commerce en machines, équipements industriels, navires et avions",
+  "official": [
+   "46.14Y"
+  ],
+  "observed": {
+   "46.14Y": 1809
+  }
+ },
+ "46.15Z": {
+  "label": "Intermédiaires du commerce en meubles, articles de ménage et quincaillerie",
+  "official": [
+   "46.15Y"
+  ],
+  "observed": {
+   "46.15Y": 982
+  }
+ },
+ "46.16Z": {
+  "label": "Intermédiaires du commerce en textiles, habillement, fourrures, chaussures et articles en cuir",
+  "official": [
+   "46.16Y"
+  ],
+  "observed": {
+   "46.16Y": 1537
+  }
+ },
+ "46.17A": {
+  "label": "Centrales d'achat alimentaires",
+  "official": [
+   "46.17G"
+  ],
+  "observed": {
+   "46.17G": 472
+  }
+ },
+ "46.17B": {
+  "label": "Autres intermédiaires du commerce en denrées, boissons et tabac",
+  "official": [
+   "46.17H"
+  ],
+  "observed": {
+   "46.17H": 3470
+  }
+ },
+ "46.18Z": {
+  "label": "Intermédiaires spécialisés dans le commerce d'autres produits spécifiques",
+  "official": [
+   "46.18Y"
+  ],
+  "observed": {
+   "46.18Y": 10850
+  }
+ },
+ "46.19A": {
+  "label": "Centrales d'achat non alimentaires",
+  "official": [
+   "46.19G"
+  ],
+  "observed": {
+   "46.19G": 839
+  }
+ },
+ "46.19B": {
+  "label": "Autres intermédiaires du commerce en produits divers",
+  "official": [
+   "46.19H"
+  ],
+  "observed": {
+   "46.19H": 69109
+  }
+ },
+ "46.21Z": {
+  "label": "Commerce de gros (commerce interentreprises) de céréales, de tabac non manufacturé, de semences et d'aliments pour le bétail",
+  "official": [
+   "46.21Y"
+  ],
+  "observed": {
+   "46.21Y": 2687
+  }
+ },
+ "46.22Z": {
+  "label": "Commerce de gros (commerce interentreprises) de fleurs et plantes",
+  "official": [
+   "46.22Y"
+  ],
+  "observed": {
+   "46.22Y": 1283
+  }
+ },
+ "46.23Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'animaux vivants",
+  "official": [
+   "46.23Y"
+  ],
+  "observed": {
+   "46.23Y": 2478
+  }
+ },
+ "46.24Z": {
+  "label": "Commerce de gros (commerce interentreprises) de cuirs et peaux",
+  "official": [
+   "46.24Y"
+  ],
+  "observed": {
+   "46.24Y": 135
+  }
+ },
+ "46.31Z": {
+  "label": "Commerce de gros (commerce interentreprises) de fruits et légumes",
+  "official": [
+   "46.31Y"
+  ],
+  "observed": {
+   "46.31Y": 5128
+  }
+ },
+ "46.32A": {
+  "label": "Commerce de gros (commerce interentreprises) de viandes de boucherie",
+  "official": [
+   "46.32G"
+  ],
+  "observed": {
+   "46.32G": 953
+  }
+ },
+ "46.32B": {
+  "label": "Commerce de gros (commerce interentreprises) de produits à base de viande",
+  "official": [
+   "46.32G"
+  ],
+  "observed": {
+   "46.32G": 303
+  }
+ },
+ "46.32C": {
+  "label": "Commerce de gros (commerce interentreprises) de volailles et gibier",
+  "official": [
+   "46.32G"
+  ],
+  "observed": {
+   "46.32G": 256
+  }
+ },
+ "46.33Z": {
+  "label": "Commerce de gros (commerce interentreprises) de produits laitiers, œufs, huiles et matières grasses comestibles",
+  "official": [
+   "46.33Y"
+  ],
+  "observed": {
+   "46.33Y": 981
+  }
+ },
+ "46.34Z": {
+  "label": "Commerce de gros (commerce interentreprises) de boissons",
+  "official": [
+   "46.34Y"
+  ],
+  "observed": {
+   "46.34Y": 11841
+  }
+ },
+ "46.35Z": {
+  "label": "Commerce de gros (commerce interentreprises) de produits à base de tabac",
+  "official": [
+   "46.35Y"
+  ],
+  "observed": {
+   "46.35Y": 84
+  }
+ },
+ "46.36Z": {
+  "label": "Commerce de gros (commerce interentreprises) de sucre, chocolat et confiserie",
+  "official": [
+   "46.36Y",
+   "46.33Y"
+  ],
+  "observed": {
+   "46.36Y": 525,
+   "46.33Y": 4
+  }
+ },
+ "46.37Z": {
+  "label": "Commerce de gros (commerce interentreprises) de café, thé, cacao et épices",
+  "official": [
+   "46.37Y"
+  ],
+  "observed": {
+   "46.37Y": 945
+  }
+ },
+ "46.38A": {
+  "label": "Commerce de gros (commerce interentreprises) de poissons, crustacés et mollusques",
+  "official": [
+   "46.32H"
+  ],
+  "observed": {
+   "46.32H": 1283
+  }
+ },
+ "46.38B": {
+  "label": "Commerce de gros (commerce interentreprises) alimentaire spécialisé divers",
+  "official": [
+   "46.38Y"
+  ],
+  "observed": {
+   "46.38Y": 4110
+  }
+ },
+ "46.39A": {
+  "label": "Commerce de gros (commerce interentreprises) de produits surgelés",
+  "official": [
+   "46.39Y"
+  ],
+  "observed": {
+   "46.39Y": 485
+  }
+ },
+ "46.39B": {
+  "label": "Commerce de gros (commerce interentreprises) alimentaire non spécialisé",
+  "official": [
+   "46.39Y"
+  ],
+  "observed": {
+   "46.39Y": 6782,
+   "46.38Y": 206
+  }
+ },
+ "46.41Z": {
+  "label": "Commerce de gros (commerce interentreprises) de textiles",
+  "official": [
+   "46.41Y"
+  ],
+  "observed": {
+   "46.41Y": 3151
+  }
+ },
+ "46.42Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'habillement et de chaussures",
+  "official": [
+   "46.42Y"
+  ],
+  "observed": {
+   "46.42Y": 11996,
+   "47.71Y": 184
+  }
+ },
+ "46.43Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'appareils électroménagers",
+  "official": [
+   "46.43H",
+   "46.64G",
+   "46.49Y",
+   "46.43G"
+  ],
+  "observed": {
+   "46.43H": 1468,
+   "46.64G": 168,
+   "46.49Y": 38,
+   "46.43G": 10
+  }
+ },
+ "46.44Z": {
+  "label": "Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretien",
+  "official": [
+   "46.44Y"
+  ],
+  "observed": {
+   "46.44Y": 1369
+  }
+ },
+ "46.45Z": {
+  "label": "Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté",
+  "official": [
+   "46.45Y"
+  ],
+  "observed": {
+   "46.45Y": 5646
+  }
+ },
+ "46.46Z": {
+  "label": "Commerce de gros (commerce interentreprises) de produits pharmaceutiques",
+  "official": [
+   "46.46Y"
+  ],
+  "observed": {
+   "46.46Y": 5166
+  }
+ },
+ "46.47Z": {
+  "label": "Commerce de gros (commerce interentreprises) de meubles, de tapis et d'appareils d'éclairage",
+  "official": [
+   "46.47Y"
+  ],
+  "observed": {
+   "46.47Y": 2741
+  }
+ },
+ "46.48Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'articles d'horlogerie et de bijouterie",
+  "official": [
+   "46.48Y"
+  ],
+  "observed": {
+   "46.48Y": 1096
+  }
+ },
+ "46.49Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'autres biens domestiques",
+  "official": [
+   "46.49Y"
+  ],
+  "observed": {
+   "46.49Y": 14772
+  }
+ },
+ "46.51Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
+  "official": [
+   "46.50Y"
+  ],
+  "observed": {
+   "46.50Y": 6815
+  }
+ },
+ "46.52Z": {
+  "label": "Commerce de gros (commerce interentreprises) de composants et d'équipements électroniques et de télécommunication",
+  "official": [
+   "46.50Y"
+  ],
+  "observed": {
+   "46.50Y": 4804
+  }
+ },
+ "46.61Z": {
+  "label": "Commerce de gros (commerce interentreprises) de matériel agricole",
+  "official": [
+   "46.61Y"
+  ],
+  "observed": {
+   "46.61Y": 3971
+  }
+ },
+ "46.62Z": {
+  "label": "Commerce de gros (commerce interentreprises) de machines-outils",
+  "official": [
+   "46.62Y"
+  ],
+  "observed": {
+   "46.62Y": 1033
+  }
+ },
+ "46.63Z": {
+  "label": "Commerce de gros (commerce interentreprises) de machines pour l'extraction, la construction et le génie civil",
+  "official": [
+   "46.63Y"
+  ],
+  "observed": {
+   "46.63Y": 1819
+  }
+ },
+ "46.64Z": {
+  "label": "Commerce de gros (commerce interentreprises) de machines pour l'industrie textile et l'habillement",
+  "official": [
+   "46.64J"
+  ],
+  "observed": {
+   "46.64J": 108
+  }
+ },
+ "46.65Z": {
+  "label": "Commerce de gros (commerce interentreprises) de mobilier de bureau",
+  "official": [
+   "46.47Y"
+  ],
+  "observed": {
+   "46.47Y": 637
+  }
+ },
+ "46.66Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'autres machines et équipements de bureau",
+  "official": [
+   "46.50Y"
+  ],
+  "observed": {
+   "46.50Y": 991
+  }
+ },
+ "46.69A": {
+  "label": "Commerce de gros (commerce interentreprises) de matériel électrique",
+  "official": [
+   "46.64G"
+  ],
+  "observed": {
+   "46.64G": 3071
+  }
+ },
+ "46.69B": {
+  "label": "Commerce de gros (commerce interentreprises) de fournitures et équipements industriels divers",
+  "official": [
+   "46.64J",
+   "46.64H"
+  ],
+  "observed": {
+   "46.64J": 11025,
+   "46.64H": 600,
+   "46.64K": 202
+  }
+ },
+ "46.69C": {
+  "label": "Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le commerce et les services",
+  "official": [
+   "46.64K"
+  ],
+  "observed": {
+   "46.64K": 5363
+  }
+ },
+ "46.71Z": {
+  "label": "Commerce de gros (commerce interentreprises) de combustibles et de produits annexes",
+  "official": [
+   "46.81Y"
+  ],
+  "observed": {
+   "46.81Y": 2306
+  }
+ },
+ "46.72Z": {
+  "label": "Commerce de gros (commerce interentreprises) de minerais et métaux",
+  "official": [
+   "46.82Y"
+  ],
+  "observed": {
+   "46.82Y": 2463
+  }
+ },
+ "46.73A": {
+  "label": "Commerce de gros (commerce interentreprises) de bois et de matériaux de construction",
+  "official": [
+   "46.83G"
+  ],
+  "observed": {
+   "46.83G": 12304
+  }
+ },
+ "46.73B": {
+  "label": "Commerce de gros (commerce interentreprises) d'appareils sanitaires et de produits de décoration",
+  "official": [
+   "46.83H",
+   "46.83J"
+  ],
+  "observed": {
+   "46.83H": 1696,
+   "46.83J": 291
+  }
+ },
+ "46.74A": {
+  "label": "Commerce de gros (commerce interentreprises) de quincaillerie",
+  "official": [
+   "46.84G"
+  ],
+  "observed": {
+   "46.84G": 1583
+  }
+ },
+ "46.74B": {
+  "label": "Commerce de gros (commerce interentreprises) de fournitures pour la plomberie et le chauffage",
+  "official": [
+   "46.84H",
+   "46.84G"
+  ],
+  "observed": {
+   "46.84H": 1405,
+   "46.84G": 212
+  }
+ },
+ "46.75Z": {
+  "label": "Commerce de gros (commerce interentreprises) de produits chimiques",
+  "official": [
+   "46.85Y"
+  ],
+  "observed": {
+   "46.85Y": 2405
+  }
+ },
+ "46.76Z": {
+  "label": "Commerce de gros (commerce interentreprises) d'autres produits intermédiaires",
+  "official": [
+   "46.86Y"
+  ],
+  "observed": {
+   "46.86Y": 2523
+  }
+ },
+ "46.77Z": {
+  "label": "Commerce de gros (commerce interentreprises) de déchets et débris",
+  "official": [
+   "46.87Y"
+  ],
+  "observed": {
+   "46.87Y": 1851
+  }
+ },
+ "46.90Z": {
+  "label": "Commerce de gros (commerce interentreprises) non spécialisé",
+  "official": [
+   "46.90Y"
+  ],
+  "observed": {
+   "46.90Y": 32556
+  }
+ },
+ "47.11A": {
+  "label": "Commerce de détail de produits surgelés",
+  "official": [
+   "47.11H",
+   "47.91Y",
+   "47.11J",
+   "47.11K"
+  ],
+  "observed": {
+   "47.11H": 267,
+   "47.91Y": 1,
+   "47.11J": 0,
+   "47.11K": 0
+  }
+ },
+ "47.11B": {
+  "label": "Commerce d'alimentation générale",
+  "official": [
+   "47.11G",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.11G": 36093,
+   "47.91Y": 18,
+   "47.12H": 613,
+   "47.11H": 449
+  }
+ },
+ "47.11C": {
+  "label": "Supérettes",
+  "official": [
+   "47.11H",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.11H": 5754,
+   "47.91Y": 1
+  }
+ },
+ "47.11D": {
+  "label": "Supermarchés",
+  "official": [
+   "47.11J",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.11J": 8767,
+   "47.91Y": 3
+  }
+ },
+ "47.11E": {
+  "label": "Magasins multi-commerces",
+  "official": [
+   "47.11J",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.11J": 48,
+   "47.91Y": 31
+  }
+ },
+ "47.11F": {
+  "label": "Hypermarchés",
+  "official": [
+   "47.11K",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.11K": 1480,
+   "47.91Y": 2
+  }
+ },
+ "47.19A": {
+  "label": "Grands magasins",
+  "official": [
+   "47.12G",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.12G": 54,
+   "47.91Y": 0
+  }
+ },
+ "47.19B": {
+  "label": "Autres commerces de détail en magasin non spécialisé",
+  "official": [
+   "47.12H",
+   "47.91Y"
+  ],
+  "observed": {
+   "47.12H": 10802,
+   "47.91Y": 130
+  }
+ },
+ "47.21Z": {
+  "label": "Commerce de détail de fruits et légumes en magasin spécialisé",
+  "official": [
+   "47.21Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.21Y": 7074,
+   "47.92J": 2
+  }
+ },
+ "47.22Z": {
+  "label": "Commerce de détail de viandes et de produits à base de viande en magasin spécialisé",
+  "official": [
+   "47.22Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.22Y": 16079,
+   "47.92J": 1
+  }
+ },
+ "47.23Z": {
+  "label": "Commerce de détail de poissons, crustacés et mollusques en magasin spécialisé",
+  "official": [
+   "47.23Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.23Y": 2433,
+   "47.92J": 2
+  }
+ },
+ "47.24Z": {
+  "label": "Commerce de détail de pain, pâtisserie et confiserie en magasin spécialisé",
+  "official": [
+   "47.24Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.24Y": 4329,
+   "47.92J": 0
+  }
+ },
+ "47.25Z": {
+  "label": "Commerce de détail de boissons en magasin spécialisé",
+  "official": [
+   "47.25Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.25Y": 8379,
+   "47.92J": 5
+  }
+ },
+ "47.26Z": {
+  "label": "Commerce de détail de produits à base de tabac en magasin spécialisé",
+  "official": [
+   "47.92H",
+   "47.26Y"
+  ],
+  "observed": {
+   "47.92H": 5086,
+   "47.26Y": 2575,
+   "56.30Y": 120
+  }
+ },
+ "47.29Z": {
+  "label": "Autres commerces de détail alimentaires en magasin spécialisé",
+  "official": [
+   "47.27H",
+   "47.27G",
+   "47.92J"
+  ],
+  "observed": {
+   "47.27H": 11575,
+   "47.27G": 2000,
+   "47.92J": 9
+  }
+ },
+ "47.30Z": {
+  "label": "Commerce de détail de carburants en magasin spécialisé",
+  "official": [
+   "47.30Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.30Y": 3543,
+   "47.92J": 52
+  }
+ },
+ "47.41Z": {
+  "label": "Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécialisé",
+  "official": [
+   "47.40Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.40Y": 5595,
+   "47.92J": 3
+  }
+ },
+ "47.42Z": {
+  "label": "Commerce de détail de matériels de télécommunication en magasin spécialisé",
+  "official": [
+   "47.40Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.40Y": 3931,
+   "47.92J": 3
+  }
+ },
+ "47.43Z": {
+  "label": "Commerce de détail de matériels audio et vidéo en magasin spécialisé",
+  "official": [
+   "47.40Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.40Y": 1112,
+   "47.92J": 0
+  }
+ },
+ "47.51Z": {
+  "label": "Commerce de détail de textiles en magasin spécialisé",
+  "official": [
+   "47.51Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.51Y": 4226,
+   "47.92J": 5
+  }
+ },
+ "47.52A": {
+  "label": "Commerce de détail de quincaillerie, peintures et verres en petites surfaces (moins de 400 m2)",
+  "official": [
+   "47.52G",
+   "47.53Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.52G": 6027,
+   "47.53Y": 5,
+   "47.92J": 1
+  }
+ },
+ "47.52B": {
+  "label": "Commerce de détail de quincaillerie, peintures et verres en grandes surfaces (400 m2et plus)",
+  "official": [
+   "47.52H",
+   "47.53Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.52H": 2481,
+   "47.53Y": 1,
+   "47.92J": 1
+  }
+ },
+ "47.53Z": {
+  "label": "Commerce de détail de tapis, moquettes et revêtements de murs et de sols en magasin spécialisé",
+  "official": [
+   "47.53Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.53Y": 902,
+   "47.92J": 1
+  }
+ },
+ "47.54Z": {
+  "label": "Commerce de détail d'appareils électroménagers en magasin spécialisé",
+  "official": [
+   "47.54Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.54Y": 3244,
+   "47.92J": 1
+  }
+ },
+ "47.59A": {
+  "label": "Commerce de détail de meubles",
+  "official": [
+   "47.55G",
+   "47.92J"
+  ],
+  "observed": {
+   "47.55G": 11749,
+   "47.92J": 7
+  }
+ },
+ "47.59B": {
+  "label": "Commerce de détail d'autres équipements du foyer",
+  "official": [
+   "47.55H",
+   "47.52G",
+   "47.69Y",
+   "47.52H",
+   "47.92J"
+  ],
+  "observed": {
+   "47.55H": 7436,
+   "47.52G": 632,
+   "47.69Y": 343,
+   "47.52H": 325,
+   "47.92J": 16
+  }
+ },
+ "47.61Z": {
+  "label": "Commerce de détail de livres en magasin spécialisé",
+  "official": [
+   "47.61Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.61Y": 7215,
+   "47.92J": 2
+  }
+ },
+ "47.62Z": {
+  "label": "Commerce de détail de journaux et papeterie en magasin spécialisé",
+  "official": [
+   "47.62Y",
+   "47.92H",
+   "47.92J"
+  ],
+  "observed": {
+   "47.62Y": 6059,
+   "47.92H": 2069,
+   "47.92J": 1
+  }
+ },
+ "47.63Z": {
+  "label": "Commerce de détail d'enregistrements musicaux et vidéo en magasin spécialisé",
+  "official": [
+   "47.69Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.69Y": 470,
+   "47.92J": 0
+  }
+ },
+ "47.64Z": {
+  "label": "Commerce de détail d'articles de sport en magasin spécialisé",
+  "official": [
+   "47.63Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.63Y": 10661,
+   "47.92J": 7
+  }
+ },
+ "47.65Z": {
+  "label": "Commerce de détail de jeux et jouets en magasin spécialisé",
+  "official": [
+   "47.64Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.64Y": 2738,
+   "47.92J": 3
+  }
+ },
+ "47.71Z": {
+  "label": "Commerce de détail d'habillement en magasin spécialisé",
+  "official": [
+   "47.71Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.71Y": 42576,
+   "47.92J": 40
+  }
+ },
+ "47.72A": {
+  "label": "Commerce de détail de la chaussure",
+  "official": [
+   "47.72G",
+   "47.92J"
+  ],
+  "observed": {
+   "47.72G": 4431,
+   "47.92J": 4
+  }
+ },
+ "47.72B": {
+  "label": "Commerce de détail de maroquinerie et d'articles de voyage",
+  "official": [
+   "47.72H",
+   "47.92J"
+  ],
+  "observed": {
+   "47.72H": 1685,
+   "47.92J": 1
+  }
+ },
+ "47.73Z": {
+  "label": "Commerce de détail de produits pharmaceutiques en magasin spécialisé",
+  "official": [
+   "47.73Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.73Y": 24336,
+   "47.92J": 5
+  }
+ },
+ "47.74Z": {
+  "label": "Commerce de détail d'articles médicaux et orthopédiques en magasin spécialisé",
+  "official": [
+   "47.74H",
+   "47.92J"
+  ],
+  "observed": {
+   "47.74H": 6227,
+   "47.92J": 1
+  }
+ },
+ "47.75Z": {
+  "label": "Commerce de détail de parfumerie et de produits de beauté en magasin spécialisé",
+  "official": [
+   "47.75Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.75Y": 9003,
+   "47.92J": 14
+  }
+ },
+ "47.76Z": {
+  "label": "Commerce de détail de fleurs, plantes, graines, engrais, animaux de compagnie et aliments pour ces animaux en magasin spécialisé",
+  "official": [
+   "47.76Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.76Y": 18762,
+   "47.92J": 1
+  }
+ },
+ "47.77Z": {
+  "label": "Commerce de détail d'articles d'horlogerie et de bijouterie en magasin spécialisé",
+  "official": [
+   "47.77Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.77Y": 5620,
+   "47.92J": 1
+  }
+ },
+ "47.78A": {
+  "label": "Commerces de détail d'optique",
+  "official": [
+   "47.74G",
+   "47.92J"
+  ],
+  "observed": {
+   "47.74G": 14663,
+   "47.92J": 3
+  }
+ },
+ "47.78B": {
+  "label": "Commerces de détail de charbons et combustibles",
+  "official": [
+   "47.78G",
+   "47.92J"
+  ],
+  "observed": {
+   "47.78G": 3582,
+   "47.92J": 2
+  }
+ },
+ "47.78C": {
+  "label": "Autres commerces de détail spécialisés divers",
+  "official": [
+   "47.78H",
+   "47.63Y",
+   "47.69Y",
+   "47.55H",
+   "47.92J"
+  ],
+  "observed": {
+   "47.78H": 27668,
+   "47.63Y": 7280,
+   "47.69Y": 1595,
+   "47.55H": 269,
+   "47.92J": 54,
+   "47.12H": 542
+  }
+ },
+ "47.79Z": {
+  "label": "Commerce de détail de biens d'occasion en magasin",
+  "official": [
+   "47.79H",
+   "47.79G",
+   "47.91Y",
+   "47.92J"
+  ],
+  "observed": {
+   "47.79H": 13370,
+   "47.79G": 1860,
+   "47.91Y": 18,
+   "47.92J": 16,
+   "47.71Y": 184
+  }
+ },
+ "47.81Z": {
+  "label": "Commerce de détail alimentaire sur éventaires et marchés",
+  "official": [
+   "47.21Y",
+   "47.11L",
+   "47.27H",
+   "47.23Y",
+   "47.27G",
+   "47.22Y",
+   "47.24Y",
+   "47.25Y",
+   "47.26Y"
+  ],
+  "observed": {
+   "47.21Y": 23411,
+   "47.11L": 9654,
+   "47.27H": 2550,
+   "47.23Y": 1305,
+   "47.27G": 887,
+   "47.22Y": 684,
+   "47.24Y": 652,
+   "47.25Y": 227,
+   "47.26Y": 0,
+   "47.12H": 488,
+   "56.12Y": 438
+  }
+ },
+ "47.82Z": {
+  "label": "Commerce de détail de textiles, d'habillement et de chaussures sur éventaires et marchés",
+  "official": [
+   "47.71Y",
+   "47.51Y",
+   "47.72G",
+   "47.79H",
+   "47.72H"
+  ],
+  "observed": {
+   "47.71Y": 21300,
+   "47.51Y": 1501,
+   "47.72G": 254,
+   "47.79H": 134,
+   "47.72H": 41,
+   "47.12H": 414
+  }
+ },
+ "47.89Z": {
+  "label": "Autres commerces de détail sur éventaires et marchés",
+  "official": [
+   "47.12H",
+   "47.75Y",
+   "47.79H",
+   "47.78H",
+   "47.76Y",
+   "47.79G",
+   "47.40Y",
+   "47.77Y",
+   "47.64Y",
+   "47.55H",
+   "47.55G",
+   "47.61Y",
+   "47.52H",
+   "47.69Y",
+   "47.53Y",
+   "47.63Y",
+   "47.54Y",
+   "47.74G",
+   "47.62Y",
+   "47.78G",
+   "47.74H"
+  ],
+  "observed": {
+   "47.12H": 70830,
+   "47.75Y": 2551,
+   "47.79H": 2137,
+   "47.78H": 1644,
+   "47.76Y": 1594,
+   "47.79G": 664,
+   "47.40Y": 369,
+   "47.77Y": 311,
+   "47.64Y": 252,
+   "47.55H": 241,
+   "47.55G": 197,
+   "47.61Y": 175,
+   "47.52H": 141,
+   "47.69Y": 140,
+   "47.53Y": 108,
+   "47.63Y": 62,
+   "47.54Y": 39,
+   "47.74G": 21,
+   "47.62Y": 20,
+   "47.78G": 13,
+   "47.74H": 6
+  }
+ },
+ "47.91A": {
+  "label": "Vente à distance sur catalogue général",
+  "official": [
+   "47.12H",
+   "47.91Y",
+   "47.11L"
+  ],
+  "observed": {
+   "47.12H": 142027,
+   "47.91Y": 9482,
+   "47.11L": 395,
+   "46.90Y": 1805
+  }
+ },
+ "47.91B": {
+  "label": "Vente à distance sur catalogue spécialisé",
+  "official": [
+   "47.71Y",
+   "47.40Y",
+   "47.75Y",
+   "47.78H",
+   "47.55H",
+   "47.64Y",
+   "47.55G",
+   "47.72G",
+   "47.79H",
+   "47.63Y",
+   "47.77Y",
+   "47.76Y",
+   "47.92J",
+   "47.61Y",
+   "47.27H",
+   "47.69Y",
+   "47.51Y",
+   "47.62Y",
+   "47.52H",
+   "47.54Y",
+   "47.72H",
+   "47.25Y",
+   "47.24Y",
+   "47.74H",
+   "47.73Y",
+   "47.79G",
+   "47.21Y",
+   "47.53Y",
+   "47.74G",
+   "47.26Y",
+   "47.27G",
+   "47.23Y",
+   "47.22Y",
+   "47.78G",
+   "47.92H",
+   "47.92G"
+  ],
+  "observed": {
+   "47.71Y": 53911,
+   "47.40Y": 33136,
+   "47.75Y": 14645,
+   "47.78H": 6397,
+   "47.55H": 5351,
+   "47.64Y": 5073,
+   "47.55G": 3630,
+   "47.72G": 2975,
+   "47.79H": 2860,
+   "47.63Y": 2646,
+   "47.77Y": 2132,
+   "47.76Y": 2015,
+   "47.92J": 1781,
+   "47.61Y": 1487,
+   "47.27H": 1485,
+   "47.69Y": 1479,
+   "47.51Y": 1340,
+   "47.62Y": 1072,
+   "47.52H": 863,
+   "47.54Y": 720,
+   "47.72H": 647,
+   "47.25Y": 511,
+   "47.24Y": 374,
+   "47.74H": 281,
+   "47.73Y": 197,
+   "47.79G": 190,
+   "47.21Y": 176,
+   "47.53Y": 151,
+   "47.74G": 142,
+   "47.26Y": 102,
+   "47.27G": 52,
+   "47.23Y": 50,
+   "47.22Y": 37,
+   "47.78G": 34,
+   "47.92H": 26,
+   "47.92G": 10,
+   "47.12H": 7047,
+   "47.91Y": 1980
+  }
+ },
+ "47.99A": {
+  "label": "Vente à domicile",
+  "official": [
+   "47.12H",
+   "47.92J",
+   "47.75Y",
+   "47.71Y",
+   "47.78H",
+   "47.91Y",
+   "47.40Y",
+   "47.27H",
+   "47.55H",
+   "47.54Y",
+   "47.77Y",
+   "47.52H",
+   "47.64Y",
+   "47.11L",
+   "47.63Y",
+   "47.74G",
+   "47.25Y",
+   "47.76Y",
+   "47.51Y",
+   "47.79H",
+   "47.21Y",
+   "47.24Y",
+   "47.55G",
+   "47.78G",
+   "47.69Y",
+   "47.61Y",
+   "47.74H",
+   "47.22Y",
+   "47.92G",
+   "47.62Y",
+   "47.72G",
+   "47.92H",
+   "47.72H",
+   "47.23Y",
+   "47.53Y",
+   "47.79G",
+   "47.27G",
+   "47.26Y"
+  ],
+  "observed": {
+   "47.12H": 233845,
+   "47.92J": 24967,
+   "47.75Y": 5856,
+   "47.71Y": 969,
+   "47.78H": 850,
+   "47.91Y": 749,
+   "47.40Y": 703,
+   "47.27H": 691,
+   "47.55H": 400,
+   "47.54Y": 353,
+   "47.77Y": 241,
+   "47.52H": 107,
+   "47.64Y": 97,
+   "47.11L": 93,
+   "47.63Y": 93,
+   "47.74G": 92,
+   "47.25Y": 87,
+   "47.76Y": 75,
+   "47.51Y": 60,
+   "47.79H": 57,
+   "47.21Y": 51,
+   "47.24Y": 42,
+   "47.55G": 39,
+   "47.78G": 38,
+   "47.69Y": 28,
+   "47.61Y": 18,
+   "47.74H": 16,
+   "47.22Y": 15,
+   "47.92G": 15,
+   "47.62Y": 11,
+   "47.72G": 11,
+   "47.92H": 9,
+   "47.72H": 8,
+   "47.23Y": 6,
+   "47.53Y": 6,
+   "47.79G": 6,
+   "47.27G": 4,
+   "47.26Y": 2
+  }
+ },
+ "47.99B": {
+  "label": "Vente par automates et autres commerces de détail hors magasin, éventaires ou marchés n.c.a.",
+  "official": [
+   "47.12H",
+   "47.25Y",
+   "47.11L",
+   "47.92J",
+   "47.24Y",
+   "47.64Y",
+   "47.27H",
+   "47.75Y",
+   "47.78H",
+   "47.91Y",
+   "47.21Y",
+   "47.40Y",
+   "47.26Y",
+   "47.71Y",
+   "47.76Y",
+   "47.63Y",
+   "47.92H",
+   "47.22Y",
+   "47.52H",
+   "47.55H",
+   "47.69Y",
+   "47.74H",
+   "47.27G",
+   "47.51Y",
+   "47.79H",
+   "47.23Y",
+   "47.72G",
+   "47.78G",
+   "47.79G",
+   "47.92G",
+   "47.53Y",
+   "47.54Y",
+   "47.55G",
+   "47.61Y",
+   "47.62Y",
+   "47.72H",
+   "47.74G",
+   "47.77Y"
+  ],
+  "observed": {
+   "47.12H": 7791,
+   "47.25Y": 726,
+   "47.11L": 384,
+   "47.92J": 162,
+   "47.24Y": 134,
+   "47.64Y": 57,
+   "47.27H": 55,
+   "47.75Y": 46,
+   "47.78H": 30,
+   "47.91Y": 22,
+   "47.21Y": 21,
+   "47.40Y": 15,
+   "47.26Y": 9,
+   "47.71Y": 9,
+   "47.76Y": 8,
+   "47.63Y": 7,
+   "47.92H": 7,
+   "47.22Y": 6,
+   "47.52H": 6,
+   "47.55H": 6,
+   "47.69Y": 6,
+   "47.74H": 4,
+   "47.27G": 2,
+   "47.51Y": 2,
+   "47.79H": 2,
+   "47.23Y": 1,
+   "47.72G": 1,
+   "47.78G": 1,
+   "47.79G": 1,
+   "47.92G": 1,
+   "47.53Y": 0,
+   "47.54Y": 0,
+   "47.55G": 0,
+   "47.61Y": 0,
+   "47.62Y": 0,
+   "47.72H": 0,
+   "47.74G": 0,
+   "47.77Y": 0
+  }
+ },
+ "49.10Z": {
+  "label": "Transport ferroviaire interurbain de voyageurs",
+  "official": [
+   "49.11Y",
+   "49.12Y"
+  ],
+  "observed": {
+   "49.11Y": 56,
+   "49.12Y": 5
+  }
+ },
+ "49.20Z": {
+  "label": "Transports ferroviaires de fret",
+  "official": [
+   "49.20Y"
+  ],
+  "observed": {
+   "49.20Y": 64
+  }
+ },
+ "49.31Z": {
+  "label": "Transports urbains et suburbains de voyageurs",
+  "official": [
+   "49.31G",
+   "49.12Y",
+   "49.34Y"
+  ],
+  "observed": {
+   "49.31G": 2099,
+   "49.12Y": 36,
+   "49.34Y": 5,
+   "49.31H": 141
+  }
+ },
+ "49.32Z": {
+  "label": "Transports de voyageurs par taxis",
+  "official": [
+   "49.33G",
+   "49.33H",
+   "52.32Y"
+  ],
+  "observed": {
+   "49.33G": 76135,
+   "49.33H": 51058,
+   "52.32Y": 32
+  }
+ },
+ "49.39A": {
+  "label": "Transports routiers réguliers de voyageurs",
+  "official": [
+   "49.31H"
+  ],
+  "observed": {
+   "49.31H": 2801
+  }
+ },
+ "49.39B": {
+  "label": "Autres transports routiers de voyageurs",
+  "official": [
+   "49.32Y",
+   "49.39Y"
+  ],
+  "observed": {
+   "49.32Y": 4517,
+   "49.39Y": 293,
+   "49.33H": 307,
+   "49.31H": 272
+  }
+ },
+ "49.39C": {
+  "label": "Téléphériques et remontées mécaniques",
+  "official": [
+   "49.34Y"
+  ],
+  "observed": {
+   "49.34Y": 193
+  }
+ },
+ "49.41A": {
+  "label": "Transports routiers de fret interurbains",
+  "official": [
+   "49.41G"
+  ],
+  "observed": {
+   "49.41G": 44836,
+   "49.41H": 562
+  }
+ },
+ "49.41B": {
+  "label": "Transports routiers de fret de proximité",
+  "official": [
+   "49.41H",
+   "53.20G",
+   "52.24H"
+  ],
+  "observed": {
+   "49.41H": 27449,
+   "53.20G": 458,
+   "52.24H": 19,
+   "49.41G": 1921
+  }
+ },
+ "49.41C": {
+  "label": "Location de camions avec chauffeur",
+  "official": [
+   "49.41J"
+  ],
+  "observed": {
+   "49.41J": 916
+  }
+ },
+ "49.42Z": {
+  "label": "Services de déménagement",
+  "official": [
+   "49.42Y"
+  ],
+  "observed": {
+   "49.42Y": 3428
+  }
+ },
+ "49.50Z": {
+  "label": "Transports par conduites",
+  "official": [
+   "49.50Y"
+  ],
+  "observed": {
+   "49.50Y": 95
+  }
+ },
+ "50.10Z": {
+  "label": "Transports maritimes et côtiers de passagers",
+  "official": [
+   "50.10Y"
+  ],
+  "observed": {
+   "50.10Y": 2359
+  }
+ },
+ "50.20Z": {
+  "label": "Transports maritimes et côtiers de fret",
+  "official": [
+   "50.20Y"
+  ],
+  "observed": {
+   "50.20Y": 483
+  }
+ },
+ "50.30Z": {
+  "label": "Transports fluviaux de passagers",
+  "official": [
+   "50.30Y"
+  ],
+  "observed": {
+   "50.30Y": 546
+  }
+ },
+ "50.40Z": {
+  "label": "Transports fluviaux de fret",
+  "official": [
+   "50.40Y"
+  ],
+  "observed": {
+   "50.40Y": 858
+  }
+ },
+ "51.10Z": {
+  "label": "Transports aériens de passagers",
+  "official": [
+   "51.10Y"
+  ],
+  "observed": {
+   "51.10Y": 1620
+  }
+ },
+ "51.21Z": {
+  "label": "Transports aériens de fret",
+  "official": [
+   "51.21Y"
+  ],
+  "observed": {
+   "51.21Y": 138
+  }
+ },
+ "51.22Z": {
+  "label": "Transports spatiaux",
+  "official": [
+   "51.22Y"
+  ],
+  "observed": {
+   "51.22Y": 4
+  }
+ },
+ "52.10A": {
+  "label": "Entreposage et stockage frigorifique",
+  "official": [
+   "52.10G",
+   "10.51H",
+   "35.24Y"
+  ],
+  "observed": {
+   "52.10G": 404,
+   "10.51H": 0,
+   "35.24Y": 0
+  }
+ },
+ "52.10B": {
+  "label": "Entreposage et stockage non frigorifique",
+  "official": [
+   "52.10H",
+   "68.20H",
+   "35.24Y"
+  ],
+  "observed": {
+   "52.10H": 3389,
+   "68.20H": 401,
+   "35.24Y": 4
+  }
+ },
+ "52.21Z": {
+  "label": "Services auxiliaires des transports terrestres",
+  "official": [
+   "52.21Y"
+  ],
+  "observed": {
+   "52.21Y": 4848
+  }
+ },
+ "52.22Z": {
+  "label": "Services auxiliaires des transports par eau",
+  "official": [
+   "52.22Y",
+   "52.26Y"
+  ],
+  "observed": {
+   "52.22Y": 742,
+   "52.26Y": 1
+  }
+ },
+ "52.23Z": {
+  "label": "Services auxiliaires des transports aériens",
+  "official": [
+   "52.23Y"
+  ],
+  "observed": {
+   "52.23Y": 831
+  }
+ },
+ "52.24A": {
+  "label": "Manutention portuaire",
+  "official": [
+   "52.24G"
+  ],
+  "observed": {
+   "52.24G": 278
+  }
+ },
+ "52.24B": {
+  "label": "Manutention non portuaire",
+  "official": [
+   "52.24H"
+  ],
+  "observed": {
+   "52.24H": 3416
+  }
+ },
+ "52.29A": {
+  "label": "Messagerie, fret express",
+  "official": [
+   "49.41G",
+   "53.20G",
+   "49.41H",
+   "52.25Y",
+   "52.31Y"
+  ],
+  "observed": {
+   "49.41G": 742,
+   "53.20G": 89,
+   "49.41H": 51,
+   "52.25Y": 51,
+   "52.31Y": 11
+  }
+ },
+ "52.29B": {
+  "label": "Affrètement et organisation des transports",
+  "official": [
+   "52.25Y",
+   "52.26Y",
+   "52.31Y",
+   "49.41G",
+   "49.41H",
+   "52.32Y",
+   "50.20Y",
+   "51.21Y",
+   "49.41J",
+   "50.40Y",
+   "49.20Y"
+  ],
+  "observed": {
+   "52.25Y": 3836,
+   "52.26Y": 1584,
+   "52.31Y": 534,
+   "49.41G": 145,
+   "49.41H": 13,
+   "52.32Y": 12,
+   "50.20Y": 8,
+   "51.21Y": 5,
+   "49.41J": 4,
+   "50.40Y": 4,
+   "49.20Y": 2
+  }
+ },
+ "53.10Z": {
+  "label": "Activités de poste dans le cadre d'une obligation de service universel",
+  "official": [
+   "53.10Y"
+  ],
+  "observed": {
+   "53.10Y": 32
+  }
+ },
+ "53.20Z": {
+  "label": "Autres activités de poste et de courrier",
+  "official": [
+   "53.20H",
+   "53.20G"
+  ],
+  "observed": {
+   "53.20H": 230381,
+   "53.20G": 21580
+  }
+ },
+ "55.10Z": {
+  "label": "Hôtels et hébergement similaire",
+  "official": [
+   "55.10Y"
+  ],
+  "observed": {
+   "55.10Y": 32357
+  }
+ },
+ "55.20Z": {
+  "label": "Hébergement touristique et autre hébergement de courte durée",
+  "official": [
+   "55.20Y"
+  ],
+  "observed": {
+   "55.20Y": 115477,
+   "68.20G": 6719
+  }
+ },
+ "55.30Z": {
+  "label": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
+  "official": [
+   "55.30Y"
+  ],
+  "observed": {
+   "55.30Y": 6615
+  }
+ },
+ "55.90Z": {
+  "label": "Autres hébergements",
+  "official": [
+   "55.90Y"
+  ],
+  "observed": {
+   "55.90Y": 1042
+  }
+ },
+ "56.10A": {
+  "label": "Restauration traditionnelle",
+  "official": [
+   "56.11G"
+  ],
+  "observed": {
+   "56.11G": 126325,
+   "56.30Y": 1387
+  }
+ },
+ "56.10B": {
+  "label": "Cafétérias et autres libres-services",
+  "official": [
+   "56.11H"
+  ],
+  "observed": {
+   "56.11H": 359
+  }
+ },
+ "56.10C": {
+  "label": "Restauration de type rapide",
+  "official": [
+   "56.11J",
+   "56.12Y"
+  ],
+  "observed": {
+   "56.11J": 145977,
+   "56.12Y": 5917
+  }
+ },
+ "56.21Z": {
+  "label": "Services des traiteurs",
+  "official": [
+   "56.21Y"
+  ],
+  "observed": {
+   "56.21Y": 38563
+  }
+ },
+ "56.29A": {
+  "label": "Restauration collective sous contrat",
+  "official": [
+   "56.22Y"
+  ],
+  "observed": {
+   "56.22Y": 535
+  }
+ },
+ "56.29B": {
+  "label": "Autres services de restauration n.c.a.",
+  "official": [
+   "56.22Y"
+  ],
+  "observed": {
+   "56.22Y": 4381
+  }
+ },
+ "56.30Z": {
+  "label": "Débits de boissons",
+  "official": [
+   "56.30Y"
+  ],
+  "observed": {
+   "56.30Y": 48056
+  }
+ },
+ "58.11Z": {
+  "label": "Édition de livres",
+  "official": [
+   "58.11Y"
+  ],
+  "observed": {
+   "58.11Y": 13237
+  }
+ },
+ "58.12Z": {
+  "label": "Édition de répertoires et de fichiers d'adresses",
+  "official": [
+   "58.19Y"
+  ],
+  "observed": {
+   "58.19Y": 119
+  }
+ },
+ "58.13Z": {
+  "label": "Édition de journaux",
+  "official": [
+   "58.12Y"
+  ],
+  "observed": {
+   "58.12Y": 7197,
+   "58.13Y": 596
+  }
+ },
+ "58.14Z": {
+  "label": "Édition de revues et périodiques",
+  "official": [
+   "58.13Y"
+  ],
+  "observed": {
+   "58.13Y": 30043,
+   "59.11G": 877
+  }
+ },
+ "58.19Z": {
+  "label": "Autres activités d'édition",
+  "official": [
+   "58.19Y"
+  ],
+  "observed": {
+   "58.19Y": 3139
+  }
+ },
+ "58.21Z": {
+  "label": "Édition de jeux électroniques",
+  "official": [
+   "58.21Y"
+  ],
+  "observed": {
+   "58.21Y": 2863
+  }
+ },
+ "58.29A": {
+  "label": "Édition de logiciels système et de réseau",
+  "official": [
+   "58.29Y"
+  ],
+  "observed": {
+   "58.29Y": 998
+  }
+ },
+ "58.29B": {
+  "label": "Edition de logiciels outils de développement et de langages",
+  "official": [
+   "58.29Y"
+  ],
+  "observed": {
+   "58.29Y": 291
+  }
+ },
+ "58.29C": {
+  "label": "Edition de logiciels applicatifs",
+  "official": [
+   "58.29Y"
+  ],
+  "observed": {
+   "58.29Y": 15101,
+   "62.10Y": 435
+  }
+ },
+ "59.11A": {
+  "label": "Production de films et de programmes pour la télévision",
+  "official": [
+   "59.11G",
+   "59.11K"
+  ],
+  "observed": {
+   "59.11G": 23628,
+   "59.11K": 436,
+   "59.12Y": 530
+  }
+ },
+ "59.11B": {
+  "label": "Production de films institutionnels et publicitaires",
+  "official": [
+   "59.11H",
+   "59.11K"
+  ],
+  "observed": {
+   "59.11H": 26868,
+   "59.11K": 478,
+   "59.11G": 2597,
+   "58.13Y": 663,
+   "59.12Y": 558
+  }
+ },
+ "59.11C": {
+  "label": "Production de films pour le cinéma",
+  "official": [
+   "59.11J",
+   "59.11K"
+  ],
+  "observed": {
+   "59.11J": 9411,
+   "59.11K": 236,
+   "59.11G": 173,
+   "59.12Y": 132
+  }
+ },
+ "59.12Z": {
+  "label": "Post-production de films cinématographiques, de vidéo et de programmes de télévision",
+  "official": [
+   "59.12Y"
+  ],
+  "observed": {
+   "59.12Y": 12003,
+   "59.11G": 933
+  }
+ },
+ "59.13A": {
+  "label": "Distribution de films cinématographiques",
+  "official": [
+   "59.13Y"
+  ],
+  "observed": {
+   "59.13Y": 551
+  }
+ },
+ "59.13B": {
+  "label": "Edition et distribution vidéo",
+  "official": [
+   "59.13Y"
+  ],
+  "observed": {
+   "59.13Y": 1176
+  }
+ },
+ "59.14Z": {
+  "label": "Projection de films cinématographiques",
+  "official": [
+   "59.14Y"
+  ],
+  "observed": {
+   "59.14Y": 2016
+  }
+ },
+ "59.20Z": {
+  "label": "Enregistrement sonore et édition musicale",
+  "official": [
+   "59.20Y"
+  ],
+  "observed": {
+   "59.20Y": 21692
+  }
+ },
+ "60.10Z": {
+  "label": "Édition et diffusion de programmes radio",
+  "official": [
+   "60.10Y"
+  ],
+  "observed": {
+   "60.10Y": 2887
+  }
+ },
+ "60.20A": {
+  "label": "Edition de chaînes généralistes",
+  "official": [
+   "60.20G",
+   "60.20H"
+  ],
+  "observed": {
+   "60.20G": 48,
+   "60.20H": 44
+  }
+ },
+ "60.20B": {
+  "label": "Edition de chaînes thématiques",
+  "official": [
+   "60.20G",
+   "60.20H"
+  ],
+  "observed": {
+   "60.20G": 153,
+   "60.20H": 135
+  }
+ },
+ "61.10Z": {
+  "label": "Télécommunications filaires",
+  "official": [
+   "61.10Y"
+  ],
+  "observed": {
+   "61.10Y": 1809
+  }
+ },
+ "61.20Z": {
+  "label": "Télécommunications sans fil",
+  "official": [
+   "61.10Y",
+   "61.90Y"
+  ],
+  "observed": {
+   "61.10Y": 225,
+   "61.90Y": 133
+  }
+ },
+ "61.30Z": {
+  "label": "Télécommunications par satellite",
+  "official": [
+   "61.10Y"
+  ],
+  "observed": {
+   "61.10Y": 83
+  }
+ },
+ "61.90Z": {
+  "label": "Autres activités de télécommunication",
+  "official": [
+   "61.90Y",
+   "61.20Y"
+  ],
+  "observed": {
+   "61.90Y": 3014,
+   "61.20Y": 681,
+   "61.10Y": 476
+  }
+ },
+ "62.01Z": {
+  "label": "Programmation informatique",
+  "official": [
+   "62.10Y"
+  ],
+  "observed": {
+   "62.10Y": 142374
+  }
+ },
+ "62.02A": {
+  "label": "Conseil en systèmes et logiciels informatiques",
+  "official": [
+   "62.20G"
+  ],
+  "observed": {
+   "62.20G": 102781
+  }
+ },
+ "62.02B": {
+  "label": "Tierce maintenance de systèmes et d'applications informatiques",
+  "official": [
+   "62.20H"
+  ],
+  "observed": {
+   "62.20H": 5842,
+   "62.20G": 104
+  }
+ },
+ "62.03Z": {
+  "label": "Gestion d'installations informatiques",
+  "official": [
+   "62.20H"
+  ],
+  "observed": {
+   "62.20H": 2888
+  }
+ },
+ "62.09Z": {
+  "label": "Autres activités informatiques",
+  "official": [
+   "62.90Y"
+  ],
+  "observed": {
+   "62.90Y": 8468,
+   "62.20G": 145
+  }
+ },
+ "63.11Z": {
+  "label": "Traitement de données, hébergement et activités connexes",
+  "official": [
+   "63.10Y",
+   "60.39Y",
+   "60.20H"
+  ],
+  "observed": {
+   "63.10Y": 9355,
+   "60.39Y": 54,
+   "60.20H": 10,
+   "62.10Y": 189
+  }
+ },
+ "63.12Z": {
+  "label": "Portails Internet",
+  "official": [
+   "63.91Y",
+   "60.39Y"
+  ],
+  "observed": {
+   "63.91Y": 9932,
+   "60.39Y": 407,
+   "62.10Y": 655
+  }
+ },
+ "63.91Z": {
+  "label": "Activités des agences de presse",
+  "official": [
+   "60.31Y"
+  ],
+  "observed": {
+   "60.31Y": 2902
+  }
+ },
+ "63.99Z": {
+  "label": "Autres services d'information n.c.a.",
+  "official": [
+   "63.92Y"
+  ],
+  "observed": {
+   "63.92Y": 1482
+  }
+ },
+ "64.11Z": {
+  "label": "Activités de banque centrale",
+  "official": [
+   "64.11Y"
+  ],
+  "observed": {
+   "64.11Y": 28
+  }
+ },
+ "64.19Z": {
+  "label": "Autres intermédiations monétaires",
+  "official": [
+   "64.19Y"
+  ],
+  "observed": {
+   "64.19Y": 5461
+  }
+ },
+ "64.20Z": {
+  "label": "Activités des sociétés holding",
+  "official": [
+   "64.21Y"
+  ],
+  "observed": {
+   "64.21Y": 144260,
+   "70.10Y": 2424
+  }
+ },
+ "64.30Z": {
+  "label": "Fonds de placement et entités financières similaires",
+  "official": [
+   "64.32Y",
+   "64.31Y"
+  ],
+  "observed": {
+   "64.32Y": 21445,
+   "64.31Y": 7276,
+   "66.30Y": 693
+  }
+ },
+ "64.91Z": {
+  "label": "Crédit-bail",
+  "official": [
+   "64.91Y"
+  ],
+  "observed": {
+   "64.91Y": 427
+  }
+ },
+ "64.92Z": {
+  "label": "Autre distribution de crédit",
+  "official": [
+   "64.92Y",
+   "64.22Y"
+  ],
+  "observed": {
+   "64.92Y": 942,
+   "64.22Y": 0
+  }
+ },
+ "64.99Z": {
+  "label": "Autres activités des services financiers, hors assurance et caisses de retraite, n.c.a.",
+  "official": [
+   "64.99Y",
+   "64.22Y",
+   "64.92Y"
+  ],
+  "observed": {
+   "64.99Y": 3663,
+   "64.22Y": 14,
+   "64.92Y": 1,
+   "77.39Y": 107
+  }
+ },
+ "65.11Z": {
+  "label": "Assurance vie",
+  "official": [
+   "65.11Y"
+  ],
+  "observed": {
+   "65.11Y": 256
+  }
+ },
+ "65.12Z": {
+  "label": "Autres assurances",
+  "official": [
+   "65.12Y"
+  ],
+  "observed": {
+   "65.12Y": 3165
+  }
+ },
+ "65.20Z": {
+  "label": "Réassurance",
+  "official": [
+   "65.20Y"
+  ],
+  "observed": {
+   "65.20Y": 106
+  }
+ },
+ "65.30Z": {
+  "label": "Caisses de retraite",
+  "official": [
+   "65.30Y"
+  ],
+  "observed": {
+   "65.30Y": 54
+  }
+ },
+ "66.11Z": {
+  "label": "Administration de marchés financiers",
+  "official": [
+   "66.11Y"
+  ],
+  "observed": {
+   "66.11Y": 132
+  }
+ },
+ "66.12Z": {
+  "label": "Courtage de valeurs mobilières et de marchandises",
+  "official": [
+   "66.12Y"
+  ],
+  "observed": {
+   "66.12Y": 1652
+  }
+ },
+ "66.19A": {
+  "label": "Supports juridiques de gestion de patrimoine mobilier",
+  "official": [
+   "66.19G"
+  ],
+  "observed": {
+   "66.19G": 34095
+  }
+ },
+ "66.19B": {
+  "label": "Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite, n.c.a.",
+  "official": [
+   "66.19H",
+   "66.30Y"
+  ],
+  "observed": {
+   "66.19H": 20737,
+   "66.30Y": 104,
+   "70.20Y": 1109,
+   "66.22Y": 263
+  }
+ },
+ "66.21Z": {
+  "label": "Évaluation des risques et dommages",
+  "official": [
+   "66.21Y"
+  ],
+  "observed": {
+   "66.21Y": 2590
+  }
+ },
+ "66.22Z": {
+  "label": "Activités des agents et courtiers d'assurances",
+  "official": [
+   "66.22Y"
+  ],
+  "observed": {
+   "66.22Y": 44682
+  }
+ },
+ "66.29Z": {
+  "label": "Autres activités auxiliaires d'assurance et de caisses de retraite",
+  "official": [
+   "66.29Y"
+  ],
+  "observed": {
+   "66.29Y": 485
+  }
+ },
+ "66.30Z": {
+  "label": "Gestion de fonds",
+  "official": [
+   "66.30Y"
+  ],
+  "observed": {
+   "66.30Y": 118634,
+   "70.10Y": 1760
+  }
+ },
+ "68.10Z": {
+  "label": "Activités des marchands de biens immobiliers",
+  "official": [
+   "68.11Y"
+  ],
+  "observed": {
+   "68.11Y": 54759
+  }
+ },
+ "68.20A": {
+  "label": "Location de logements",
+  "official": [
+   "68.20G",
+   "55.90Y"
+  ],
+  "observed": {
+   "68.20G": 1207170,
+   "55.90Y": 6524
+  }
+ },
+ "68.20B": {
+  "label": "Location de terrains et d'autres biens immobiliers",
+  "official": [
+   "68.20H"
+  ],
+  "observed": {
+   "68.20H": 2111273
+  }
+ },
+ "68.31Z": {
+  "label": "Agences immobilières",
+  "official": [
+   "68.31Y",
+   "68.32H"
+  ],
+  "observed": {
+   "68.31Y": 147471,
+   "68.32H": 1447
+  }
+ },
+ "68.32A": {
+  "label": "Administration d'immeubles et autres biens immobiliers",
+  "official": [
+   "68.32H"
+  ],
+  "observed": {
+   "68.32H": 51239,
+   "81.10Y": 3147
+  }
+ },
+ "68.32B": {
+  "label": "Supports juridiques de gestion de patrimoine immobilier",
+  "official": [
+   "68.32G"
+  ],
+  "observed": {
+   "68.32G": 19148
+  }
+ },
+ "69.10Z": {
+  "label": "Activités juridiques",
+  "official": [
+   "69.10Y"
+  ],
+  "observed": {
+   "69.10Y": 120651
+  }
+ },
+ "69.20Z": {
+  "label": "Activités comptables",
+  "official": [
+   "69.20Y"
+  ],
+  "observed": {
+   "69.20Y": 34047
+  }
+ },
+ "70.10Z": {
+  "label": "Activités des sièges sociaux",
+  "official": [
+   "70.10Y"
+  ],
+  "observed": {
+   "70.10Y": 131504
+  }
+ },
+ "70.21Z": {
+  "label": "Conseil en relations publiques et communication",
+  "official": [
+   "73.30Y"
+  ],
+  "observed": {
+   "73.30Y": 88416,
+   "70.20Y": 915
+  }
+ },
+ "70.22Z": {
+  "label": "Conseil pour les affaires et autres conseils de gestion",
+  "official": [
+   "70.20Y"
+  ],
+  "observed": {
+   "70.20Y": 405980
+  }
+ },
+ "71.11Z": {
+  "label": "Activités d'architecture",
+  "official": [
+   "71.11Y"
+  ],
+  "observed": {
+   "71.11Y": 44633
+  }
+ },
+ "71.12A": {
+  "label": "Activité des géomètres",
+  "official": [
+   "71.12Y"
+  ],
+  "observed": {
+   "71.12Y": 2822
+  }
+ },
+ "71.12B": {
+  "label": "Ingénierie, études techniques",
+  "official": [
+   "71.12Y"
+  ],
+  "observed": {
+   "71.12Y": 91531
+  }
+ },
+ "71.20A": {
+  "label": "Contrôle technique automobile",
+  "official": [
+   "71.20G"
+  ],
+  "observed": {
+   "71.20G": 6338
+  }
+ },
+ "71.20B": {
+  "label": "Analyses, essais et inspections techniques",
+  "official": [
+   "71.20H"
+  ],
+  "observed": {
+   "71.20H": 14620
+  }
+ },
+ "72.11Z": {
+  "label": "Recherche-développement en biotechnologie",
+  "official": [
+   "72.10G"
+  ],
+  "observed": {
+   "72.10G": 2369
+  }
+ },
+ "72.19Z": {
+  "label": "Recherche-développement en autres sciences physiques et naturelles",
+  "official": [
+   "72.10H"
+  ],
+  "observed": {
+   "72.10H": 9235
+  }
+ },
+ "72.20Z": {
+  "label": "Recherche-développement en sciences humaines et sociales",
+  "official": [
+   "72.20Y"
+  ],
+  "observed": {
+   "72.20Y": 4779
+  }
+ },
+ "73.11Z": {
+  "label": "Activités des agences de publicité",
+  "official": [
+   "73.11Y"
+  ],
+  "observed": {
+   "73.11Y": 41551
+  }
+ },
+ "73.12Z": {
+  "label": "Régie publicitaire de médias",
+  "official": [
+   "73.12Y"
+  ],
+  "observed": {
+   "73.12Y": 4479
+  }
+ },
+ "73.20Z": {
+  "label": "Études de marché et sondages",
+  "official": [
+   "73.20Y"
+  ],
+  "observed": {
+   "73.20Y": 5602
+  }
+ },
+ "74.10Z": {
+  "label": "Activités spécialisées de design",
+  "official": [
+   "74.12Y",
+   "74.11Y",
+   "74.13Y",
+   "71.11Y",
+   "74.14Y"
+  ],
+  "observed": {
+   "74.12Y": 62548,
+   "74.11Y": 24328,
+   "74.13Y": 18345,
+   "71.11Y": 7767,
+   "74.14Y": 3337
+  }
+ },
+ "74.20Z": {
+  "label": "Activités photographiques",
+  "official": [
+   "74.20Y",
+   "18.12Y"
+  ],
+  "observed": {
+   "74.20Y": 74913,
+   "18.12Y": 95
+  }
+ },
+ "74.30Z": {
+  "label": "Traduction et interprétation",
+  "official": [
+   "74.30Y"
+  ],
+  "observed": {
+   "74.30Y": 29879
+  }
+ },
+ "74.90A": {
+  "label": "Activité des économistes de la construction",
+  "official": [
+   "74.99Y",
+   "71.12Y"
+  ],
+  "observed": {
+   "74.99Y": 11774,
+   "71.12Y": 1026
+  }
+ },
+ "74.90B": {
+  "label": "Activités spécialisées, scientifiques et techniques diverses",
+  "official": [
+   "74.99Y",
+   "74.91Y",
+   "80.09Y"
+  ],
+  "observed": {
+   "74.99Y": 47704,
+   "74.91Y": 4253,
+   "80.09Y": 556,
+   "70.20Y": 1912
+  }
+ },
+ "75.00Z": {
+  "label": "Activités vétérinaires",
+  "official": [
+   "75.00Y"
+  ],
+  "observed": {
+   "75.00Y": 14915
+  }
+ },
+ "77.11A": {
+  "label": "Location de courte durée de voitures et de véhicules automobiles légers",
+  "official": [
+   "77.11Y"
+  ],
+  "observed": {
+   "77.11Y": 17739
+  }
+ },
+ "77.11B": {
+  "label": "Location de longue durée de voitures et de véhicules automobiles légers",
+  "official": [
+   "77.11Y"
+  ],
+  "observed": {
+   "77.11Y": 3498
+  }
+ },
+ "77.12Z": {
+  "label": "Location et location-bail de camions",
+  "official": [
+   "77.11Y",
+   "77.12Y"
+  ],
+  "observed": {
+   "77.11Y": 1812,
+   "77.12Y": 737
+  }
+ },
+ "77.21Z": {
+  "label": "Location et location-bail d'articles de loisirs et de sport",
+  "official": [
+   "77.21Y"
+  ],
+  "observed": {
+   "77.21Y": 7393
+  }
+ },
+ "77.22Z": {
+  "label": "Location de vidéocassettes et disques vidéo",
+  "official": [
+   "77.22Y"
+  ],
+  "observed": {
+   "77.22Y": 188
+  }
+ },
+ "77.29Z": {
+  "label": "Location et location-bail d'autres biens personnels et domestiques",
+  "official": [
+   "77.22Y"
+  ],
+  "observed": {
+   "77.22Y": 9444
+  }
+ },
+ "77.31Z": {
+  "label": "Location et location-bail de machines et équipements agricoles",
+  "official": [
+   "77.31Y"
+  ],
+  "observed": {
+   "77.31Y": 6302
+  }
+ },
+ "77.32Z": {
+  "label": "Location et location-bail de machines et équipements pour la construction",
+  "official": [
+   "77.32Y"
+  ],
+  "observed": {
+   "77.32Y": 4777
+  }
+ },
+ "77.33Z": {
+  "label": "Location et location-bail de machines de bureau et de matériel informatique",
+  "official": [
+   "77.33Y"
+  ],
+  "observed": {
+   "77.33Y": 424
+  }
+ },
+ "77.34Z": {
+  "label": "Location et location-bail de matériels de transport par eau",
+  "official": [
+   "77.34Y"
+  ],
+  "observed": {
+   "77.34Y": 1400
+  }
+ },
+ "77.35Z": {
+  "label": "Location et location-bail de matériels de transport aérien",
+  "official": [
+   "77.35Y"
+  ],
+  "observed": {
+   "77.35Y": 1077
+  }
+ },
+ "77.39Z": {
+  "label": "Location et location-bail d'autres machines, équipements et biens matériels n.c.a.",
+  "official": [
+   "77.39Y",
+   "77.11Y",
+   "77.12Y"
+  ],
+  "observed": {
+   "77.39Y": 31268,
+   "77.11Y": 12749,
+   "77.12Y": 85,
+   "64.91Y": 4833,
+   "68.20H": 1192,
+   "77.32Y": 1041
+  }
+ },
+ "77.40Z": {
+  "label": "Location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",
+  "official": [
+   "77.40G",
+   "77.40H",
+   "64.99Y",
+   "66.12Y"
+  ],
+  "observed": {
+   "77.40G": 2985,
+   "77.40H": 1016,
+   "64.99Y": 7,
+   "66.12Y": 0
+  }
+ },
+ "78.10Z": {
+  "label": "Activités des agences de placement de main-d'œuvre",
+  "official": [
+   "78.10Y"
+  ],
+  "observed": {
+   "78.10Y": 4038
+  }
+ },
+ "78.20Z": {
+  "label": "Activités des agences de travail temporaire",
+  "official": [
+   "78.20G"
+  ],
+  "observed": {
+   "78.20G": 6711
+  }
+ },
+ "78.30Z": {
+  "label": "Autre mise à disposition de ressources humaines",
+  "official": [
+   "78.20H"
+  ],
+  "observed": {
+   "78.20H": 11401
+  }
+ },
+ "79.11Z": {
+  "label": "Activités des agences de voyage",
+  "official": [
+   "79.11Y",
+   "55.40Y",
+   "52.32Y",
+   "77.51Y"
+  ],
+  "observed": {
+   "79.11Y": 6570,
+   "55.40Y": 12,
+   "52.32Y": 10,
+   "77.51Y": 2,
+   "79.12Y": 324
+  }
+ },
+ "79.12Z": {
+  "label": "Activités des voyagistes",
+  "official": [
+   "79.12Y"
+  ],
+  "observed": {
+   "79.12Y": 3572
+  }
+ },
+ "79.90Z": {
+  "label": "Autres services de réservation et activités connexes",
+  "official": [
+   "79.90Y",
+   "55.40Y",
+   "82.40Y",
+   "52.32Y",
+   "56.40Y",
+   "77.51Y"
+  ],
+  "observed": {
+   "79.90Y": 14475,
+   "55.40Y": 82,
+   "82.40Y": 59,
+   "52.32Y": 41,
+   "56.40Y": 2,
+   "77.51Y": 2,
+   "79.12Y": 400
+  }
+ },
+ "80.10Z": {
+  "label": "Activités de sécurité privée",
+  "official": [
+   "80.01Y"
+  ],
+  "observed": {
+   "80.01Y": 15869,
+   "80.09Y": 170
+  }
+ },
+ "80.20Z": {
+  "label": "Activités liées aux systèmes de sécurité",
+  "official": [
+   "80.09Y"
+  ],
+  "observed": {
+   "80.09Y": 4817
+  }
+ },
+ "80.30Z": {
+  "label": "Activités d'enquête",
+  "official": [
+   "80.01Y"
+  ],
+  "observed": {
+   "80.01Y": 1371
+  }
+ },
+ "81.10Z": {
+  "label": "Activités combinées de soutien lié aux bâtiments",
+  "official": [
+   "81.10Y"
+  ],
+  "observed": {
+   "81.10Y": 2790,
+   "94.99Y": 158648
+  }
+ },
+ "81.21Z": {
+  "label": "Nettoyage courant des bâtiments",
+  "official": [
+   "81.21Y",
+   "81.10Y",
+   "96.91Y"
+  ],
+  "observed": {
+   "81.21Y": 195698,
+   "81.10Y": 33230,
+   "96.91Y": 6754,
+   "81.22Y": 3596
+  }
+ },
+ "81.22Z": {
+  "label": "Autres activités de nettoyage des bâtiments et nettoyage industriel",
+  "official": [
+   "81.22Y"
+  ],
+  "observed": {
+   "81.22Y": 19422
+  }
+ },
+ "81.29A": {
+  "label": "Désinfection, désinsectisation, dératisation",
+  "official": [
+   "81.23G"
+  ],
+  "observed": {
+   "81.23G": 7110
+  }
+ },
+ "81.29B": {
+  "label": "Autres activités de nettoyage n.c.a.",
+  "official": [
+   "81.23H"
+  ],
+  "observed": {
+   "81.23H": 7085,
+   "81.22Y": 105
+  }
+ },
+ "81.30Z": {
+  "label": "Services d'aménagement paysager",
+  "official": [
+   "81.30Y"
+  ],
+  "observed": {
+   "81.30Y": 66017
+  }
+ },
+ "82.11Z": {
+  "label": "Services administratifs combinés de bureau",
+  "official": [
+   "82.10Y"
+  ],
+  "observed": {
+   "82.10Y": 83383
+  }
+ },
+ "82.19Z": {
+  "label": "Photocopie, préparation de documents et autres activités spécialisées de soutien de bureau",
+  "official": [
+   "82.10Y",
+   "18.12Y"
+  ],
+  "observed": {
+   "82.10Y": 37732,
+   "18.12Y": 301
+  }
+ },
+ "82.20Z": {
+  "label": "Activités de centres d'appels",
+  "official": [
+   "82.20Y"
+  ],
+  "observed": {
+   "82.20Y": 5827
+  }
+ },
+ "82.30Z": {
+  "label": "Organisation de foires, salons professionnels et congrès",
+  "official": [
+   "82.30Y",
+   "93.29Y"
+  ],
+  "observed": {
+   "82.30Y": 22352,
+   "93.29Y": 7743,
+   "94.99Y": 344
+  }
+ },
+ "82.91Z": {
+  "label": "Activités des agences de recouvrement de factures et des sociétés d'information financière sur la clientèle",
+  "official": [
+   "82.91Y"
+  ],
+  "observed": {
+   "82.91Y": 824
+  }
+ },
+ "82.92Z": {
+  "label": "Activités de conditionnement",
+  "official": [
+   "82.92Y"
+  ],
+  "observed": {
+   "82.92Y": 2112
+  }
+ },
+ "82.99Z": {
+  "label": "Autres activités de soutien aux entreprises n.c.a.",
+  "official": [
+   "82.99Y",
+   "96.40Y",
+   "46.19H",
+   "82.40Y",
+   "43.60Y",
+   "46.13Y",
+   "82.91Y",
+   "46.18Y",
+   "47.92J",
+   "47.91Y",
+   "46.17H",
+   "85.61Y",
+   "46.11Y",
+   "47.92G",
+   "61.20Y",
+   "86.97Y",
+   "46.15Y",
+   "47.92H",
+   "46.14Y",
+   "46.16Y",
+   "77.51Y",
+   "46.17G",
+   "95.40Y",
+   "46.12Y",
+   "53.30Y",
+   "77.52Y",
+   "46.19G",
+   "87.91Y"
+  ],
+  "observed": {
+   "82.99Y": 40187,
+   "96.40Y": 21662,
+   "46.19H": 5907,
+   "82.40Y": 4007,
+   "43.60Y": 1229,
+   "46.13Y": 798,
+   "82.91Y": 348,
+   "46.18Y": 98,
+   "47.92J": 40,
+   "47.91Y": 38,
+   "46.17H": 37,
+   "85.61Y": 34,
+   "46.11Y": 23,
+   "47.92G": 22,
+   "61.20Y": 14,
+   "86.97Y": 12,
+   "46.15Y": 11,
+   "47.92H": 11,
+   "46.14Y": 9,
+   "46.16Y": 9,
+   "77.51Y": 8,
+   "46.17G": 6,
+   "95.40Y": 6,
+   "46.12Y": 5,
+   "53.30Y": 5,
+   "77.52Y": 5,
+   "46.19G": 2,
+   "87.91Y": 1,
+   "70.20Y": 1227,
+   "82.10Y": 1058
+  }
+ },
+ "84.11Z": {
+  "label": "Administration publique générale",
+  "official": [
+   "84.11Y"
+  ],
+  "observed": {
+   "84.11Y": 41005
+  }
+ },
+ "84.12Z": {
+  "label": "Administration publique (tutelle) de la santé, de la formation, de la culture et des services sociaux, autre que sécurité sociale",
+  "official": [
+   "84.12Y"
+  ],
+  "observed": {
+   "84.12Y": 3351
+  }
+ },
+ "84.13Z": {
+  "label": "Administration publique (tutelle) des activités économiques",
+  "official": [
+   "84.13Y"
+  ],
+  "observed": {
+   "84.13Y": 2296
+  }
+ },
+ "84.21Z": {
+  "label": "Affaires étrangères",
+  "official": [
+   "84.21Y"
+  ],
+  "observed": {
+   "84.21Y": 220
+  }
+ },
+ "84.22Z": {
+  "label": "Défense",
+  "official": [
+   "84.22Y"
+  ],
+  "observed": {
+   "84.22Y": 6
+  }
+ },
+ "84.23Z": {
+  "label": "Justice",
+  "official": [
+   "84.23Y"
+  ],
+  "observed": {
+   "84.23Y": 357
+  }
+ },
+ "84.24Z": {
+  "label": "Activités d'ordre public et de sécurité",
+  "official": [
+   "84.24Y"
+  ],
+  "observed": {
+   "84.24Y": 195
+  }
+ },
+ "84.25Z": {
+  "label": "Services du feu et de secours",
+  "official": [
+   "84.25Y"
+  ],
+  "observed": {
+   "84.25Y": 563
+  }
+ },
+ "84.30A": {
+  "label": "Activités générales de sécurité sociale",
+  "official": [
+   "84.30G"
+  ],
+  "observed": {
+   "84.30G": 433
+  }
+ },
+ "84.30B": {
+  "label": "Gestion des retraites complémentaires",
+  "official": [
+   "84.30H"
+  ],
+  "observed": {
+   "84.30H": 402
+  }
+ },
+ "84.30C": {
+  "label": "Distribution sociale de revenus",
+  "official": [
+   "84.30J"
+  ],
+  "observed": {
+   "84.30J": 135
+  }
+ },
+ "85.10Z": {
+  "label": "Enseignement pré-primaire",
+  "official": [
+   "85.10Y"
+  ],
+  "observed": {
+   "85.10Y": 219
+  }
+ },
+ "85.20Z": {
+  "label": "Enseignement primaire",
+  "official": [
+   "85.20Y"
+  ],
+  "observed": {
+   "85.20Y": 4699
+  }
+ },
+ "85.31Z": {
+  "label": "Enseignement secondaire général",
+  "official": [
+   "85.31Y"
+  ],
+  "observed": {
+   "85.31Y": 9299
+  }
+ },
+ "85.32Z": {
+  "label": "Enseignement secondaire technique ou professionnel",
+  "official": [
+   "85.32Y"
+  ],
+  "observed": {
+   "85.32Y": 5296
+  }
+ },
+ "85.41Z": {
+  "label": "Enseignement post-secondaire non supérieur",
+  "official": [
+   "85.33Y"
+  ],
+  "observed": {
+   "85.33Y": 110
+  }
+ },
+ "85.42Z": {
+  "label": "Enseignement supérieur",
+  "official": [
+   "85.40Y"
+  ],
+  "observed": {
+   "85.40Y": 13350,
+   "85.59H": 138
+  }
+ },
+ "85.51Z": {
+  "label": "Enseignement de disciplines sportives et d'activités de loisirs",
+  "official": [
+   "85.51Y",
+   "93.13Y"
+  ],
+  "observed": {
+   "85.51Y": 121562,
+   "93.13Y": 4262,
+   "85.59H": 1480
+  }
+ },
+ "85.52Z": {
+  "label": "Enseignement culturel",
+  "official": [
+   "85.52Y"
+  ],
+  "observed": {
+   "85.52Y": 60759
+  }
+ },
+ "85.53Z": {
+  "label": "Enseignement de la conduite",
+  "official": [
+   "85.53Y"
+  ],
+  "observed": {
+   "85.53Y": 18274
+  }
+ },
+ "85.59A": {
+  "label": "Formation continue d'adultes",
+  "official": [
+   "85.59G"
+  ],
+  "observed": {
+   "85.59G": 89748,
+   "85.59H": 979
+  }
+ },
+ "85.59B": {
+  "label": "Autres enseignements",
+  "official": [
+   "85.59H"
+  ],
+  "observed": {
+   "85.59H": 118778
+  }
+ },
+ "85.60Z": {
+  "label": "Activités de soutien à l'enseignement",
+  "official": [
+   "85.69Y"
+  ],
+  "observed": {
+   "85.69Y": 11903,
+   "85.59H": 324
+  }
+ },
+ "86.10Z": {
+  "label": "Activités hospitalières",
+  "official": [
+   "86.10Y"
+  ],
+  "observed": {
+   "86.10Y": 3606
+  }
+ },
+ "86.21Z": {
+  "label": "Activité des médecins généralistes",
+  "official": [
+   "86.21Y"
+  ],
+  "observed": {
+   "86.21Y": 98841
+  }
+ },
+ "86.22A": {
+  "label": "Activités de radiodiagnostic et de radiothérapie",
+  "official": [
+   "86.22Y"
+  ],
+  "observed": {
+   "86.22Y": 6012
+  }
+ },
+ "86.22B": {
+  "label": "Activités chirurgicales",
+  "official": [
+   "86.22Y"
+  ],
+  "observed": {
+   "86.22Y": 7034
+  }
+ },
+ "86.22C": {
+  "label": "Autres activités des médecins spécialistes",
+  "official": [
+   "86.22Y"
+  ],
+  "observed": {
+   "86.22Y": 60156
+  }
+ },
+ "86.23Z": {
+  "label": "Pratique dentaire",
+  "official": [
+   "86.23Y"
+  ],
+  "observed": {
+   "86.23Y": 49200
+  }
+ },
+ "86.90A": {
+  "label": "Ambulances",
+  "official": [
+   "86.92Y"
+  ],
+  "observed": {
+   "86.92Y": 5898
+  }
+ },
+ "86.90B": {
+  "label": "Laboratoires d'analyses médicales",
+  "official": [
+   "86.91Y"
+  ],
+  "observed": {
+   "86.91Y": 3246
+  }
+ },
+ "86.90C": {
+  "label": "Centres de collecte et banques d'organes",
+  "official": [
+   "86.99Y"
+  ],
+  "observed": {
+   "86.99Y": 154
+  }
+ },
+ "86.90D": {
+  "label": "Activités des infirmiers et des sages-femmes",
+  "official": [
+   "86.94G",
+   "86.94H"
+  ],
+  "observed": {
+   "86.94G": 142168,
+   "86.94H": 5193
+  }
+ },
+ "86.90E": {
+  "label": "Activités des professionnels de la rééducation, de l'appareillage et des pédicures-podologues",
+  "official": [
+   "86.95Y",
+   "86.99Y",
+   "86.96Y"
+  ],
+  "observed": {
+   "86.95Y": 127174,
+   "86.99Y": 33205,
+   "86.96Y": 19536
+  }
+ },
+ "86.90F": {
+  "label": "Activités de santé humaine non classées ailleurs",
+  "official": [
+   "86.93Y",
+   "86.96Y",
+   "86.99Y"
+  ],
+  "observed": {
+   "86.93Y": 62388,
+   "86.96Y": 34975,
+   "86.99Y": 20678
+  }
+ },
+ "87.10A": {
+  "label": "Hébergement médicalisé pour personnes âgées",
+  "official": [
+   "87.10G"
+  ],
+  "observed": {
+   "87.10G": 3126
+  }
+ },
+ "87.10B": {
+  "label": "Hébergement médicalisé pour enfants handicapés",
+  "official": [
+   "87.10H"
+  ],
+  "observed": {
+   "87.10H": 310
+  }
+ },
+ "87.10C": {
+  "label": "Hébergement médicalisé pour adultes handicapés et autre hébergement médicalisé",
+  "official": [
+   "87.10J"
+  ],
+  "observed": {
+   "87.10J": 161
+  }
+ },
+ "87.20A": {
+  "label": "Hébergement social pour handicapés mentaux et malades mentaux",
+  "official": [
+   "87.20G"
+  ],
+  "observed": {
+   "87.20G": 627
+  }
+ },
+ "87.20B": {
+  "label": "Hébergement social pour toxicomanes",
+  "official": [
+   "87.20H"
+  ],
+  "observed": {
+   "87.20H": 54
+  }
+ },
+ "87.30A": {
+  "label": "Hébergement social pour personnes âgées",
+  "official": [
+   "87.30G"
+  ],
+  "observed": {
+   "87.30G": 1787
+  }
+ },
+ "87.30B": {
+  "label": "Hébergement social pour handicapés physiques",
+  "official": [
+   "87.30H"
+  ],
+  "observed": {
+   "87.30H": 91
+  }
+ },
+ "87.90A": {
+  "label": "Hébergement social pour enfants en difficultés",
+  "official": [
+   "87.99G"
+  ],
+  "observed": {
+   "87.99G": 1645
+  }
+ },
+ "87.90B": {
+  "label": "Hébergement social pour adultes et familles en difficultés et autre hébergement social",
+  "official": [
+   "87.99H"
+  ],
+  "observed": {
+   "87.99H": 1513
+  }
+ },
+ "88.10A": {
+  "label": "Aide à domicile",
+  "official": [
+   "88.10G"
+  ],
+  "observed": {
+   "88.10G": 23170
+  }
+ },
+ "88.10B": {
+  "label": "Accueil ou accompagnement sans hébergement d'adultes handicapés ou de personnes âgées",
+  "official": [
+   "88.10H"
+  ],
+  "observed": {
+   "88.10H": 2117
+  }
+ },
+ "88.10C": {
+  "label": "Aide par le travail",
+  "official": [
+   "88.10J"
+  ],
+  "observed": {
+   "88.10J": 1029
+  }
+ },
+ "88.91A": {
+  "label": "Accueil de jeunes enfants",
+  "official": [
+   "88.91G",
+   "88.91H",
+   "85.10Y"
+  ],
+  "observed": {
+   "88.91G": 15654,
+   "88.91H": 5543,
+   "85.10Y": 294
+  }
+ },
+ "88.91B": {
+  "label": "Accueil ou accompagnement sans hébergement d'enfants handicapés",
+  "official": [
+   "88.91J"
+  ],
+  "observed": {
+   "88.91J": 965
+  }
+ },
+ "88.99A": {
+  "label": "Autre accueil ou accompagnement sans hébergement d'enfants\n et d'adolescents",
+  "official": [
+   "88.99G"
+  ],
+  "observed": {
+   "88.99G": 4930
+  }
+ },
+ "88.99B": {
+  "label": "Action sociale sans hébergement n.c.a.",
+  "official": [
+   "88.99H"
+  ],
+  "observed": {
+   "88.99H": 75946
+  }
+ },
+ "90.01Z": {
+  "label": "Arts du spectacle vivant",
+  "official": [
+   "90.20Y",
+   "90.39G"
+  ],
+  "observed": {
+   "90.20Y": 122370,
+   "90.39G": 42540
+  }
+ },
+ "90.02Z": {
+  "label": "Activités de soutien au spectacle vivant",
+  "official": [
+   "90.39H",
+   "90.39G"
+  ],
+  "observed": {
+   "90.39H": 31796,
+   "90.39G": 2164
+  }
+ },
+ "90.03A": {
+  "label": "Création artistique relevant des arts plastiques",
+  "official": [
+   "90.12Y",
+   "91.30Y"
+  ],
+  "observed": {
+   "90.12Y": 133940,
+   "91.30Y": 682
+  }
+ },
+ "90.03B": {
+  "label": "Autre création artistique",
+  "official": [
+   "90.11Y",
+   "90.13Y"
+  ],
+  "observed": {
+   "90.11Y": 57799,
+   "90.13Y": 24354,
+   "90.12Y": 3882
+  }
+ },
+ "90.04Z": {
+  "label": "Gestion de salles de spectacles",
+  "official": [
+   "90.31H",
+   "90.31G"
+  ],
+  "observed": {
+   "90.31H": 3056,
+   "90.31G": 251
+  }
+ },
+ "91.01Z": {
+  "label": "Gestion des bibliothèques et des archives",
+  "official": [
+   "91.11Y",
+   "91.12Y"
+  ],
+  "observed": {
+   "91.11Y": 1686,
+   "91.12Y": 70
+  }
+ },
+ "91.02Z": {
+  "label": "Gestion des musées",
+  "official": [
+   "91.21Y"
+  ],
+  "observed": {
+   "91.21Y": 2010
+  }
+ },
+ "91.03Z": {
+  "label": "Gestion des sites et monuments historiques et des attractions touristiques similaires",
+  "official": [
+   "91.22Y"
+  ],
+  "observed": {
+   "91.22Y": 5066
+  }
+ },
+ "91.04Z": {
+  "label": "Gestion des jardins botaniques et zoologiques et des réserves naturelles",
+  "official": [
+   "91.41Y",
+   "91.42Y"
+  ],
+  "observed": {
+   "91.41Y": 957,
+   "91.42Y": 47
+  }
+ },
+ "92.00Z": {
+  "label": "Organisation de jeux de hasard et d'argent",
+  "official": [
+   "92.00Y"
+  ],
+  "observed": {
+   "92.00Y": 925
+  }
+ },
+ "93.11Z": {
+  "label": "Gestion d'installations sportives",
+  "official": [
+   "93.11Y",
+   "93.12Y",
+   "93.29Y"
+  ],
+  "observed": {
+   "93.11Y": 5239,
+   "93.12Y": 1182,
+   "93.29Y": 99
+  }
+ },
+ "93.12Z": {
+  "label": "Activités de clubs de sports",
+  "official": [
+   "93.12Y"
+  ],
+  "observed": {
+   "93.12Y": 195321
+  }
+ },
+ "93.13Z": {
+  "label": "Activités des centres de culture physique",
+  "official": [
+   "93.13Y"
+  ],
+  "observed": {
+   "93.13Y": 5633
+  }
+ },
+ "93.19Z": {
+  "label": "Autres activités liées au sport",
+  "official": [
+   "93.19Y",
+   "93.29Y"
+  ],
+  "observed": {
+   "93.19Y": 45694,
+   "93.29Y": 2069
+  }
+ },
+ "93.21Z": {
+  "label": "Activités des parcs d'attractions et parcs à thèmes",
+  "official": [
+   "93.21Y",
+   "93.29Y"
+  ],
+  "observed": {
+   "93.21Y": 4322,
+   "93.29Y": 2119
+  }
+ },
+ "93.29Z": {
+  "label": "Autres activités récréatives et de loisirs",
+  "official": [
+   "93.29Y",
+   "96.99H",
+   "93.19Y",
+   "93.12Y",
+   "93.11Y"
+  ],
+  "observed": {
+   "93.29Y": 121905,
+   "96.99H": 384,
+   "93.19Y": 216,
+   "93.12Y": 114,
+   "93.11Y": 30
+  }
+ },
+ "94.11Z": {
+  "label": "Activités des organisations patronales et consulaires",
+  "official": [
+   "94.11Y"
+  ],
+  "observed": {
+   "94.11Y": 9488
+  }
+ },
+ "94.12Z": {
+  "label": "Activités des organisations professionnelles",
+  "official": [
+   "94.12Y"
+  ],
+  "observed": {
+   "94.12Y": 12041
+  }
+ },
+ "94.20Z": {
+  "label": "Activités des syndicats de salariés",
+  "official": [
+   "94.20Y"
+  ],
+  "observed": {
+   "94.20Y": 13420
+  }
+ },
+ "94.91Z": {
+  "label": "Activités des organisations religieuses",
+  "official": [
+   "94.91Y"
+  ],
+  "observed": {
+   "94.91Y": 21273
+  }
+ },
+ "94.92Z": {
+  "label": "Activités des organisations politiques",
+  "official": [
+   "94.92Y"
+  ],
+  "observed": {
+   "94.92Y": 3475
+  }
+ },
+ "94.99Z": {
+  "label": "Autres organisations fonctionnant par adhésion volontaire",
+  "official": [
+   "94.99Y"
+  ],
+  "observed": {
+   "94.99Y": 584198
+  }
+ },
+ "95.11Z": {
+  "label": "Réparation d'ordinateurs et d'équipements périphériques",
+  "official": [
+   "95.10Y"
+  ],
+  "observed": {
+   "95.10Y": 13893
+  }
+ },
+ "95.12Z": {
+  "label": "Réparation d'équipements de communication",
+  "official": [
+   "95.10Y"
+  ],
+  "observed": {
+   "95.10Y": 4071
+  }
+ },
+ "95.21Z": {
+  "label": "Réparation de produits électroniques grand public",
+  "official": [
+   "95.21Y"
+  ],
+  "observed": {
+   "95.21Y": 2263
+  }
+ },
+ "95.22Z": {
+  "label": "Réparation d'appareils électroménagers et d'équipements pour la maison et le jardin",
+  "official": [
+   "95.22Y"
+  ],
+  "observed": {
+   "95.22Y": 4045
+  }
+ },
+ "95.23Z": {
+  "label": "Réparation de chaussures et d'articles en cuir",
+  "official": [
+   "95.23Y"
+  ],
+  "observed": {
+   "95.23Y": 3049
+  }
+ },
+ "95.24Z": {
+  "label": "Réparation de meubles et d'équipements du foyer",
+  "official": [
+   "95.24Y"
+  ],
+  "observed": {
+   "95.24Y": 5642
+  }
+ },
+ "95.25Z": {
+  "label": "Réparation d'articles d'horlogerie et de bijouterie",
+  "official": [
+   "95.25Y"
+  ],
+  "observed": {
+   "95.25Y": 1014
+  }
+ },
+ "95.29Z": {
+  "label": "Réparation d'autres biens personnels et domestiques",
+  "official": [
+   "95.29H",
+   "95.29G"
+  ],
+  "observed": {
+   "95.29H": 23549,
+   "95.29G": 2948
+  }
+ },
+ "96.01A": {
+  "label": "Blanchisserie-teinturerie de gros",
+  "official": [
+   "96.10G",
+   "53.20H"
+  ],
+  "observed": {
+   "96.10G": 677,
+   "53.20H": 0
+  }
+ },
+ "96.01B": {
+  "label": "Blanchisserie-teinturerie de détail",
+  "official": [
+   "96.10H",
+   "96.91Y",
+   "53.20H"
+  ],
+  "observed": {
+   "96.10H": 10178,
+   "96.91Y": 33,
+   "53.20H": 10
+  }
+ },
+ "96.02A": {
+  "label": "Coiffure",
+  "official": [
+   "96.21G",
+   "96.21H"
+  ],
+  "observed": {
+   "96.21G": 68343,
+   "96.21H": 38150
+  }
+ },
+ "96.02B": {
+  "label": "Soins de beauté",
+  "official": [
+   "96.22Y"
+  ],
+  "observed": {
+   "96.22Y": 115795
+  }
+ },
+ "96.03Z": {
+  "label": "Services funéraires",
+  "official": [
+   "96.30Y"
+  ],
+  "observed": {
+   "96.30Y": 6793
+  }
+ },
+ "96.04Z": {
+  "label": "Entretien corporel",
+  "official": [
+   "96.23Y"
+  ],
+  "observed": {
+   "96.23Y": 43876
+  }
+ },
+ "96.09Z": {
+  "label": "Autres services personnels n.c.a.",
+  "official": [
+   "96.99H",
+   "96.99G",
+   "86.96Y",
+   "86.93Y"
+  ],
+  "observed": {
+   "96.99H": 203632,
+   "96.99G": 29090,
+   "86.96Y": 8569,
+   "86.93Y": 2104
+  }
+ },
+ "97.00Z": {
+  "label": "Activités des ménages en tant qu'employeurs de personnel domestique",
+  "official": [
+   "97.00Y"
+  ],
+  "observed": {
+   "97.00Y": 30
+  }
+ },
+ "98.10Z": {
+  "label": "Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre",
+  "official": [
+   "98.10Y"
+  ],
+  "observed": {
+   "98.10Y": 0
+  }
+ },
+ "98.20Z": {
+  "label": "Activités indifférenciées des ménages en tant que producteurs de services pour usage propre",
+  "official": [
+   "98.20Y"
+  ],
+  "observed": {
+   "98.20Y": 1
+  }
+ },
+ "99.00Z": {
+  "label": "Activités des organisations et organismes extraterritoriaux",
+  "official": [
+   "99.00Y"
+  ],
+  "observed": {
+   "99.00Y": 674
+  }
+ }
+}
