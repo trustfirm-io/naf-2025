@@ -26,7 +26,7 @@ CSV en UTF-8, séparés par des virgules.
 - **`table_officielle = false`** : 84 passages absents de la table officielle, mais constatés sur au moins 100 entreprises et 1 % des entreprises de l'ancien code. Exemple : `81.10Z` devient presque toujours `94.99Y`.
 - **Un recodage n'est pas un changement d'activité.** Si vous suivez les changements d'activité, comparez le nouveau code aux codes issus de l'ancien avant de créer une alerte.
 
-`entreprises` compte les entreprises actives qui portaient les deux codes en décembre 2026.
+`entreprises` compte les entreprises actives qui portaient les deux codes au 1er janvier 2027.
 
 ## Exemples
 
@@ -55,6 +55,6 @@ Avec un SIREN, un SIRET ou un ancien code : [trustfirm.io/fr/code-ape](https://t
 
 ## Source et licence
 
-Source : Insee, table de passage NAF rév. 2 – NAF 2025 et répertoire Sirene, décembre 2026. Données sous [Licence Ouverte 2.0](https://github.com/etalab/licence-ouverte/blob/master/LO.md). Comptages et mise en forme : [TrustFirm](https://trustfirm.io), sans lien avec l'Insee.
+Source : Insee, table de passage NAF rév. 2 – NAF 2025 et répertoire Sirene, 1er janvier 2027. Données sous [Licence Ouverte 2.0](https://github.com/etalab/licence-ouverte/blob/master/LO.md). Comptages et mise en forme : [TrustFirm](https://trustfirm.io), sans lien avec l'Insee.
 
 Une erreur ? Ouvrez une « issue ».
